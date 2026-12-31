@@ -1,3 +1,23 @@
+Package: 34os-astro
+Architecture: amd64
+Version: 2.3.2
+Priority: optional
+Section: x11
+Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
+Depends: libx11-6, libxft2, libxext6, libimlib2t64 | libimlib2, x11-xserver-utils
+Filename: pool/main/34os-astro_2.3.2_amd64.deb
+Size: 40186
+MD5sum: fa451e3956b5b180651a880f09877e54
+SHA1: 592695c12085d8aa3cf9f1be6d9763a843e471aa
+SHA256: 14fd4e768cd61611d31ed6a8f315f05dbcc9c957505753d14c16c20cae28a63b
+SHA512: 6815860c80d1d46e3f9952fa4776938e9cd30f695f28e5bd86a2ebf381911143d57f79bc974c3f453bcac02d76cb80f6c266899960a64b81e54be8912a76ac10
+Homepage: https://github.com/nekomimi0128/34OS
+Description: Astro desktop for 34OS
+ The Astro window manager of 34OS: left-rail menu, desktop
+ icons and panel. Delivered through the 34OS apt repository
+ and applied with 34update. The new window manager takes
+ effect at the next login.
+
 Package: 34os-keyring
 Architecture: all
 Version: 2.2.1
@@ -47,6 +67,25 @@ MD5sum: b155633e0e90e16123566c225844c9cd
 SHA1: a0918dd87c4382b16ee50b0cbb2579f320f18f22
 SHA256: 584b98d5f2b89f9bbc10025f5c67614e526b79a643d12117bf2a9f9d10edad73
 SHA512: 80b5efc5eb1e6750c2f8da8dc488a135f0d996d0f94e1fc903e8ed534900bf5ee5a4057d5281f6019e7d6742b3945f5bc888fac9529ba2a90d3691e8f7f65471
+Homepage: https://github.com/nekomimi0128/34OS
+Description: 34OS front-stage tools
+ 34man (Japanese manual), wifi, help and 34update, the
+ front-stage commands of 34OS. Updates are delivered through
+ the 34OS apt repository and applied with 34update.
+
+Package: 34os-tools
+Architecture: all
+Version: 2.2.3
+Priority: optional
+Section: misc
+Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
+Depends: bash, network-manager, man-db, apt, sudo
+Filename: pool/main/34os-tools_2.2.3_all.deb
+Size: 9120
+MD5sum: 2894d8ed6a41adf247f2ca61f928ccf2
+SHA1: 30f973e797c7c67bf2267acae5ee9789b45ad77d
+SHA256: 259d40264b7dba35a1e865ad218e820785805141dd273825461228bd314af678
+SHA512: 18e87a46338f842056f5bb15354aea325dbd5a897651c67e5c7f47ac655a0af829c21791b2d8bb735382830ec4954df66bb8ea0301e8da30906c607c39220985
 Homepage: https://github.com/nekomimi0128/34OS
 Description: 34OS front-stage tools
  34man (Japanese manual), wifi, help and 34update, the
