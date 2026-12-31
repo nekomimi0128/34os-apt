@@ -34,3 +34,22 @@ Description: 34OS front-stage tools
  front-stage commands of 34OS. Updates are delivered through
  the 34OS apt repository and applied with 34update.
 
+Package: 34os-tools
+Architecture: all
+Version: 2.2.2
+Priority: optional
+Section: misc
+Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
+Depends: bash, network-manager, man-db, apt, sudo
+Filename: pool/main/34os-tools_2.2.2_all.deb
+Size: 9010
+MD5sum: b155633e0e90e16123566c225844c9cd
+SHA1: a0918dd87c4382b16ee50b0cbb2579f320f18f22
+SHA256: 584b98d5f2b89f9bbc10025f5c67614e526b79a643d12117bf2a9f9d10edad73
+SHA512: 80b5efc5eb1e6750c2f8da8dc488a135f0d996d0f94e1fc903e8ed534900bf5ee5a4057d5281f6019e7d6742b3945f5bc888fac9529ba2a90d3691e8f7f65471
+Homepage: https://github.com/nekomimi0128/34OS
+Description: 34OS front-stage tools
+ 34man (Japanese manual), wifi, help and 34update, the
+ front-stage commands of 34OS. Updates are delivered through
+ the 34OS apt repository and applied with 34update.
+
