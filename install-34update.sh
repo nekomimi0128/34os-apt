@@ -7,7 +7,7 @@ if [ "$(id -u)" -ne 0 ]; then
   exit 1
 fi
 mkdir -p /usr/share/keyrings
-cat > /tmp/34os-key.asc <<'KEYEOF'
+cat > /usr/share/keyrings/34os.asc <<'KEYEOF'
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 
 mDMEay5bxhYJKwYBBAHaRw8BAQdA4TUoNAvXa5HmQO9+/NJoBHv0Gh4zR4u5uDBk
@@ -20,10 +20,10 @@ mTm+RMLKQH6G6CK7+Sl/efGYH+LT2Qs=
 -----END PGP PUBLIC KEY BLOCK-----
 KEYEOF
 # フィンガープリント確認: 0D0C 0AAC D340 52A7 44FF 4A6D 2EBF 94CF 5975 6F6F
-gpg --batch --yes --dearmor -o /usr/share/keyrings/34os.gpg /tmp/34os-key.asc
-rm -f /tmp/34os-key.asc
+# aptはarmored鍵(.asc)をそのまま読める。gpgコマンド不要
+chmod 644 /usr/share/keyrings/34os.asc
 cat > /etc/apt/sources.list.d/34os.list <<'EOF'
-deb [signed-by=/usr/share/keyrings/34os.gpg] https://nekomimi0128.github.io/34os-apt topnumber main
+deb [signed-by=/usr/share/keyrings/34os.asc] https://nekomimi0128.github.io/34os-apt topnumber main
 EOF
 apt-get update
 apt-get install -y 34os-keyring 34os-tools
