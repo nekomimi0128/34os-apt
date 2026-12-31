@@ -23,7 +23,7 @@ KEYEOF
 # aptはarmored鍵(.asc)をそのまま読める。gpgコマンド不要
 chmod 644 /usr/share/keyrings/34os.asc
 cat > /etc/apt/sources.list.d/34os.list <<'EOF'
-deb [signed-by=/usr/share/keyrings/34os.asc] https://nekomimi0128.github.io/34os-apt topnumber main
+deb [signed-by=/usr/share/keyrings/34os.asc] https://34os.nekomimi0128.com/34update topnumber main
 EOF
 apt-get update -o Dir::Etc::sourcelist=/etc/apt/sources.list.d/34os.list -o Dir::Etc::sourceparts=- 
 apt-get install -y 34os-keyring 34os-tools
