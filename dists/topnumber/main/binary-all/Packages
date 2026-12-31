@@ -109,3 +109,4 @@ Description: 34OS front-stage tools
  34man (Japanese manual), wifi, help and 34update, the
  front-stage commands of 34OS. Updates are delivered through
  the 34OS apt repository and applied with 34update.
+
