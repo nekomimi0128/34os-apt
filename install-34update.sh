@@ -25,6 +25,6 @@ chmod 644 /usr/share/keyrings/34os.asc
 cat > /etc/apt/sources.list.d/34os.list <<'EOF'
 deb [signed-by=/usr/share/keyrings/34os.asc] https://34os.nekomimi0128.com/34update topnumber main
 EOF
-apt-get update -o Dir::Etc::sourcelist=/etc/apt/sources.list.d/34os.list -o Dir::Etc::sourceparts=- 
+apt-get update -o Dir::Etc::sourcelist=/etc/apt/sources.list.d/34os.list -o Dir::Etc::sourceparts=- -o APT::Get::List-Cleanup=0
 apt-get install -y 34os-keyring 34os-tools 34os-astro
 echo "導入が終わりました。34update で更新を確認できます。"
