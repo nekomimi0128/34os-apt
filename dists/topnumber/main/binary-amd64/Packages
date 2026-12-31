@@ -1,0 +1,36 @@
+Package: 34os-keyring
+Architecture: all
+Version: 2.2.1
+Priority: optional
+Section: misc
+Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
+Filename: pool/main/34os-keyring_2.2.1_all.deb
+Size: 1496
+MD5sum: 83c7281c5b0225133f38607d873afa60
+SHA1: fccfe7bafcb232729e79e082ea657a54cb01d08e
+SHA256: 7bb2e0f98a7a5373725f31076f65ba1db91fec4247030e022136a587b68b2b36
+SHA512: 667f21bb6c85129f22660d46d4ba7b611fa5ba10e6bcd15b6e86aae61ba84e9d9a399b90258432446f9dea6ea566a6a3774a3c724fa34dcd3090373f506c6fc9
+Homepage: https://github.com/nekomimi0128/34OS
+Description: 34OS repository signing key
+ Public key used by apt to verify that 34OS updates really
+ come from the 34OS repository.
+
+Package: 34os-tools
+Architecture: all
+Version: 2.2.1
+Priority: optional
+Section: misc
+Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
+Depends: bash, network-manager, man-db, apt, sudo
+Filename: pool/main/34os-tools_2.2.1_all.deb
+Size: 8178
+MD5sum: f3a7192bf7e600d6123ba10dac7d8ff1
+SHA1: 1a3363d1c8c142c9e224dad7ca3b7e2bba4506d3
+SHA256: 698721b3e7cd8132ca6cea556401c29ceb630091bd102766bb0dc7a3a6816fe7
+SHA512: 47a46e05d0f9d361d0b233d8592b1a08d1ec2248001d6af895d18b1305b7f0fe924a194a12d315dc550434083a80b6cfe27246859f258ed1bcbd4b2f1b143e97
+Homepage: https://github.com/nekomimi0128/34OS
+Description: 34OS front-stage tools
+ 34man (Japanese manual), wifi, help and 34update, the
+ front-stage commands of 34OS. Updates are delivered through
+ the 34OS apt repository and applied with 34update.
+
