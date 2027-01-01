@@ -137,6 +137,26 @@ Description: 34OS repository signing key
 
 Package: 34os-tools
 Architecture: all
+Version: 2.2.10
+Priority: optional
+Section: misc
+Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
+Depends: bash, network-manager, man-db, apt, sudo
+Filename: pool/main/34os-tools_2.2.10_all.deb
+Size: 16104
+MD5sum: 8de3f1b76f721dbc30da717cd6c1bcb8
+SHA1: b8a2b28d8635949a81c98127749990a07fb4f4e1
+SHA256: 8128b01df7b7467e9794289dcccc25ed5e3072708160ac753d537317268c4040
+SHA512: 568dac69e8c9d89d352c4474b932c0886fbfb7c665b02ccaa396a728177465efecda77a6218833c827d730f67cbd895e43aabfed7ddaa21e8f6733a1c19c45d8
+Homepage: https://github.com/nekomimi0128/34OS
+Description: 34OS front-stage tools
+ 34man (Japanese manual), wifi, help, 34update, 34fetch and
+ the easter eggs beppan, 34time, unique and nyancat, the front-stage
+ commands of 34OS. Updates are delivered through
+ the 34OS apt repository and applied with 34update.
+
+Package: 34os-tools
+Architecture: all
 Version: 2.2.1
 Priority: optional
 Section: misc
@@ -308,4 +328,3 @@ Description: 34OS front-stage tools
  eggs beppan, 34time, unique and nyancat, the front-stage
  commands of 34OS. Updates are delivered through
  the 34OS apt repository and applied with 34update.
-
