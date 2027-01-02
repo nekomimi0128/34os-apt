@@ -305,6 +305,42 @@ Description: 34OS front-stage tools
 
 Package: 34os-tools
 Architecture: all
+Version: 2.2.20
+Priority: optional
+Section: misc
+Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
+Depends: bash, network-manager, man-db, apt, sudo
+Recommends: firefox-esr, fcitx5-frontend-gtk3, polkitd, mpv, xdg-utils, shared-mime-info, desktop-file-utils
+Filename: pool/main/34os-tools_2.2.20_all.deb
+Size: 25798
+MD5sum: 59c8f98f4fcbae0b69c16d944b759bc8
+SHA1: c95d686a499648617706c59c46bd8c5c042bd1f5
+SHA256: c043431abd3ac3c8afd002ca54a5de7bb98b10c4bef24f17f0caafafb94e2171
+SHA512: 6e99cf5cce4cf2b643ba740ab1a706c3d0dac44066f7350c8830a55cff3a00b184527bbb0389dfda7daff93e8a0f47f8992109afbc4ec07a7b397c80e5ba812e
+Homepage: https://github.com/nekomimi0128/34OS
+Description: 34OS front-stage tools
+ 34man (Japanese manual), wifi, help, 34update, 34fetch, browser,
+ 34os-hotspot （共感通信， variable password, warns before the
+ Wi-Fi link drops, notifies through 34pop instead of gxmessage)
+ and the easter eggs beppan, 34time, unique and nyancat, the
+ front-stage commands of 34OS. Updates are delivered through
+ the 34OS apt repository and applied with 34update. Firefox ESR
+ is recommended (not depended on) so existing installs switch
+ their default browser to ESR when the Mozilla repository lists
+ are present, without blocking the update when they are not.
+ Also ships a polkit rule so the owner (sudo group) can reboot
+ and power off from the menu without an admin password, and a
+ sudoers drop-in that lets the sudo group run only the
+ argument-validating 34update-root helper without a password,
+ so 34update needs no admin password either. Also ships the
+ tty1 login wrapper: gui default screen gets the 34os-greeter
+ GUI login screen, cli keeps the fbterm CLI login. Also ships
+ play (mpv wrapper), its desktop entry and the system
+ mimeapps.list defaults, so wav/mp3/ogg/flac and other music
+ files play in the standard player with no chooser dialog.
+
+Package: 34os-tools
+Architecture: all
 Version: 2.2.2
 Priority: optional
 Section: misc
