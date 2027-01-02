@@ -111,6 +111,32 @@ Description: 34OS front-stage tools
 
 Package: 34os-tools
 Architecture: all
+Version: 2.2.14
+Priority: optional
+Section: misc
+Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
+Depends: bash, network-manager, man-db, apt, sudo
+Recommends: firefox-esr, fcitx5-frontend-gtk3
+Filename: pool/main/34os-tools_2.2.14_all.deb
+Size: 19614
+MD5sum: 9801b3d7db8fc55fa4b71de4ac4a7661
+SHA1: 3d2dac1756e6585ba70b9060e64c9af931058e9e
+SHA256: 9da676a328827b61c2798ee6de327abf3c1fc547ecb87db4aa74d72ccf47aea1
+SHA512: 2444655ba98741c1178ffc7ae66260043c4ff22b2974355e7c8a62bd2950f99fd88de27f569fdbf1ef4615ff89d185f6006104bc13bcf3c3ddb57b0087fbcde8
+Homepage: https://github.com/nekomimi0128/34OS
+Description: 34OS front-stage tools
+ 34man (Japanese manual), wifi, help, 34update, 34fetch, browser,
+ 34os-hotspot （共感通信， variable password, warns before the
+ Wi-Fi link drops, notifies through 34pop instead of gxmessage)
+ and the easter eggs beppan, 34time, unique and nyancat, the
+ front-stage commands of 34OS. Updates are delivered through
+ the 34OS apt repository and applied with 34update. Firefox ESR
+ is recommended (not depended on) so existing installs switch
+ their default browser to ESR when the Mozilla repository lists
+ are present, without blocking the update when they are not.
+
+Package: 34os-tools
+Architecture: all
 Version: 2.2.1
 Priority: optional
 Section: misc
