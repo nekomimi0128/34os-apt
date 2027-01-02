@@ -123,6 +123,27 @@ Description: Astro desktop for 34OS
 
 Package: 34os-astro
 Architecture: amd64
+Version: 2.3.16
+Priority: optional
+Section: x11
+Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
+Depends: libx11-6, libxft2, libxext6, libxfixes3, libimlib2t64 | libimlib2
+Recommends: scrot
+Filename: pool/main/34os-astro_2.3.16_amd64.deb
+Size: 122694
+MD5sum: 4c3491bcba7491d0da235740f5f1f511
+SHA1: f4bd0483cbf6f2dbaf8dcb9491a23844ed2fdb43
+SHA256: f537f4d6c9772d920c647977ada865f99286c52edb0bb8738a0443b654c95e50
+SHA512: 2bc05b2df7e44cf005a047f4c02747f5e5a5b3ad8c391c95096d2740ab33e550428a23b50648d4d8736503ae1e4dec2df67680fd455439b937f5880a2421d9ee
+Homepage: https://github.com/nekomimi0128/34OS
+Description: Astro desktop for 34OS
+ The Astro window manager of 34OS: left-rail menu, desktop
+ icons and panel. Delivered through the 34OS apt repository
+ and applied with 34update. The new window manager takes
+ effect at the next login.
+
+Package: 34os-astro
+Architecture: amd64
 Version: 2.3.2
 Priority: optional
 Section: x11
@@ -707,3 +728,4 @@ Description: 34OS front-stage tools
  eggs beppan, 34time, unique and nyancat, the front-stage
  commands of 34OS. Updates are delivered through
  the 34OS apt repository and applied with 34update.
+
