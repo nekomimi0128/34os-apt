@@ -975,3 +975,24 @@ Description: 34OS front-stage tools
  commands of 34OS. Updates are delivered through
  the 34OS apt repository and applied with 34update.
 
+Package: 34os-astro
+Architecture: amd64
+Version: 2.3.20
+Priority: optional
+Section: x11
+Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
+Depends: libx11-6, libxft2, libxext6, libxfixes3, libdbus-1-3, libimlib2t64 | libimlib2
+Recommends: scrot
+Filename: pool/main/34os-astro_2.3.20_amd64.deb
+Size: 186962
+MD5sum: 89503f3d61bb1ba6f60bd59aaa92ffd3
+SHA1: 0fd22ebaecabcf106e5145433bb80aa562f602a0
+SHA256: 48241af43bca67675b6043615a8029f0542c640d77dcc5447ac2d0a213ff05e2
+SHA512: 551f11954c5cf6ab85b9155dd4dfa91b4af37c8045f73ebbccc8d93f6ca1f572c6edc7462bf4ad7fccbb84082a428fc85bae7c9b28a88dbc37f7695bfff82f0f
+Homepage: https://github.com/nekomimi0128/34OS
+Description: Astro desktop for 34OS
+ The Astro window manager of 34OS: left-rail menu, desktop
+ icons and panel. Delivered through the 34OS apt repository
+ and applied with 34update. The new window manager takes
+ effect at the next login.
+
