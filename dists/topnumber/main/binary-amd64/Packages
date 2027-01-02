@@ -40,6 +40,26 @@ Description: Astro desktop for 34OS
 
 Package: 34os-astro
 Architecture: amd64
+Version: 2.3.12
+Priority: optional
+Section: x11
+Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
+Depends: libx11-6, libxft2, libxext6, libimlib2t64 | libimlib2
+Filename: pool/main/34os-astro_2.3.12_amd64.deb
+Size: 103128
+MD5sum: 8d4d9963f663ccf9fd305239f1cf5fec
+SHA1: 474e947e06dd333f631fbf7fe713e0be1d2a8e7e
+SHA256: fa226c76b55ff20b52214dc1e24f7cb79acdbd50740c13c26de4fbab323cf392
+SHA512: 2cdebde9ac7de915a1f5aa1fb97535cc32136d68e3878cd71594085fc5be7a3b4b81dfbd021edec69b6941b3dab5295bc15835b451cc307f7eafc05ff29d952a
+Homepage: https://github.com/nekomimi0128/34OS
+Description: Astro desktop for 34OS
+ The Astro window manager of 34OS: left-rail menu, desktop
+ icons and panel. Delivered through the 34OS apt repository
+ and applied with 34update. The new window manager takes
+ effect at the next login.
+
+Package: 34os-astro
+Architecture: amd64
 Version: 2.3.2
 Priority: optional
 Section: x11
@@ -323,6 +343,32 @@ MD5sum: 9801b3d7db8fc55fa4b71de4ac4a7661
 SHA1: 3d2dac1756e6585ba70b9060e64c9af931058e9e
 SHA256: 9da676a328827b61c2798ee6de327abf3c1fc547ecb87db4aa74d72ccf47aea1
 SHA512: 2444655ba98741c1178ffc7ae66260043c4ff22b2974355e7c8a62bd2950f99fd88de27f569fdbf1ef4615ff89d185f6006104bc13bcf3c3ddb57b0087fbcde8
+Homepage: https://github.com/nekomimi0128/34OS
+Description: 34OS front-stage tools
+ 34man (Japanese manual), wifi, help, 34update, 34fetch, browser,
+ 34os-hotspot （共感通信， variable password, warns before the
+ Wi-Fi link drops, notifies through 34pop instead of gxmessage)
+ and the easter eggs beppan, 34time, unique and nyancat, the
+ front-stage commands of 34OS. Updates are delivered through
+ the 34OS apt repository and applied with 34update. Firefox ESR
+ is recommended (not depended on) so existing installs switch
+ their default browser to ESR when the Mozilla repository lists
+ are present, without blocking the update when they are not.
+
+Package: 34os-tools
+Architecture: all
+Version: 2.2.15
+Priority: optional
+Section: misc
+Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
+Depends: bash, network-manager, man-db, apt, sudo
+Recommends: firefox-esr, fcitx5-frontend-gtk3
+Filename: pool/main/34os-tools_2.2.15_all.deb
+Size: 19752
+MD5sum: f228a53fba2c8096c73a5dd43cbfe8be
+SHA1: e88b822178ea49c5adb228e9105c5d194a8211fe
+SHA256: 325a7f1381eb7ddfdee89d922393f8aa3bab644e35ddce23afa42927810bcab6
+SHA512: b15eeab6720a88896c3b42599bfa949c6b4cc945b81128644c6cc885561bf6021e13931187a176b04293ba6544cf110e91d9538e9680500e10ae917d303dc237
 Homepage: https://github.com/nekomimi0128/34OS
 Description: 34OS front-stage tools
  34man (Japanese manual), wifi, help, 34update, 34fetch, browser,
