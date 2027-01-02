@@ -165,6 +165,27 @@ Description: Astro desktop for 34OS
 
 Package: 34os-astro
 Architecture: amd64
+Version: 2.3.18
+Priority: optional
+Section: x11
+Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
+Depends: libx11-6, libxft2, libxext6, libxfixes3, libimlib2t64 | libimlib2
+Recommends: scrot
+Filename: pool/main/34os-astro_2.3.18_amd64.deb
+Size: 157348
+MD5sum: 8fb110e7af377f40cbf528f7e886544b
+SHA1: 30f3c4006ccc1b787a85f302e70d3285186b4cbd
+SHA256: 59ffbd0ff7d6ea616f29f815c0062ada5e2ec2b67a2c827772639a46f3c620fc
+SHA512: 9f2eb9da70a634468d6ac9b34717bb228dcbce6161bc69a1c19bf61cacfcfe9a7648930e7ae5173de555e8e2bc7f52fbcdffe2ae42c5deae52e2a1174b384658
+Homepage: https://github.com/nekomimi0128/34OS
+Description: Astro desktop for 34OS
+ The Astro window manager of 34OS: left-rail menu, desktop
+ icons and panel. Delivered through the 34OS apt repository
+ and applied with 34update. The new window manager takes
+ effect at the next login.
+
+Package: 34os-astro
+Architecture: amd64
 Version: 2.3.2
 Priority: optional
 Section: x11
