@@ -404,6 +404,34 @@ Description: 34OS front-stage tools
 
 Package: 34os-tools
 Architecture: all
+Version: 2.2.16
+Priority: optional
+Section: misc
+Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
+Depends: bash, network-manager, man-db, apt, sudo
+Recommends: firefox-esr, fcitx5-frontend-gtk3, polkitd
+Filename: pool/main/34os-tools_2.2.16_all.deb
+Size: 20402
+MD5sum: 30f34a17f86cace3a8b8f30ad6f07180
+SHA1: f47769693a8a3a49637323cdff1001f8ed403b42
+SHA256: d2f4ee7f2cd72bc94d21f70b766f8c798af574eefc312f2b2ca75ba9095500c5
+SHA512: 254262baa4de559b976a3d2711b4819f00c2ace6651af49af697b4fac66db5b53700bae782824132e78afdc6765925a680a8232c3a98fbd80265c6c796ff3713
+Homepage: https://github.com/nekomimi0128/34OS
+Description: 34OS front-stage tools
+ 34man (Japanese manual), wifi, help, 34update, 34fetch, browser,
+ 34os-hotspot （共感通信， variable password, warns before the
+ Wi-Fi link drops, notifies through 34pop instead of gxmessage)
+ and the easter eggs beppan, 34time, unique and nyancat, the
+ front-stage commands of 34OS. Updates are delivered through
+ the 34OS apt repository and applied with 34update. Firefox ESR
+ is recommended (not depended on) so existing installs switch
+ their default browser to ESR when the Mozilla repository lists
+ are present, without blocking the update when they are not.
+ Also ships a polkit rule so the owner (sudo group) can reboot
+ and power off from the menu without an admin password.
+
+Package: 34os-tools
+Architecture: all
 Version: 2.2.1
 Priority: optional
 Section: misc
