@@ -37,6 +37,30 @@ Description: 34OS front-stage tools
 
 Package: 34os-tools
 Architecture: all
+Version: 2.2.11
+Priority: optional
+Section: misc
+Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
+Depends: bash, network-manager, man-db, apt, sudo
+Recommends: firefox-esr
+Filename: pool/main/34os-tools_2.2.11_all.deb
+Size: 16890
+MD5sum: 72e14bc30a4db6e393f54f0b5a506536
+SHA1: 923e20c3ddb5b3e6f1825fb675ed82d5e5f00b43
+SHA256: 76c72e8d7c3ed8e451a4143c22fcfd4257edf480058e298f090c58407ae3db8a
+SHA512: 9c03e897907334453c4461cba1677e0e2881dd65c6f9bfe0f2b5e2be5bc8334f0ba8fbf5a06e2688aaa13ebca04ebd2c55fbc6ce5c13acc734bdec1f0c7f721b
+Homepage: https://github.com/nekomimi0128/34OS
+Description: 34OS front-stage tools
+ 34man (Japanese manual), wifi, help, 34update, 34fetch, browser
+ and the easter eggs beppan, 34time, unique and nyancat, the
+ front-stage commands of 34OS. Updates are delivered through
+ the 34OS apt repository and applied with 34update. Firefox ESR
+ is recommended (not depended on) so existing installs switch
+ their default browser to ESR when the Mozilla repository lists
+ are present, without blocking the update when they are not.
+
+Package: 34os-tools
+Architecture: all
 Version: 2.2.1
 Priority: optional
 Section: misc
