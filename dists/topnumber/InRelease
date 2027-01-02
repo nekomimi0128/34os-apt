@@ -4,39 +4,39 @@ Hash: SHA512
 Architectures: amd64 all
 Codename: topnumber
 Components: main
-Date: Sat, 02 Jan 2027 08:27:53 +0000
+Date: Sat, 02 Jan 2027 08:38:20 +0000
 Description: 34OS update repository
 Label: 34OS
 Origin: 34OS
 Suite: topnumber
 MD5Sum:
- 13aad6af21f48ccadcb2374929de2d6c              178 Release
+ 37528775921f447a5e17fdf41e7c85e2              178 Release
  6b378e367a37d2b1148fb785d590e375            33937 main/binary-all/Packages
  0988cad2070cc8115bc54fca86a2c400             6586 main/binary-all/Packages.gz
- 0afb14ec00cd3f0b678d78de9437f45b            51320 main/binary-amd64/Packages
- 8676f62a07191e6f4fc9d2531cc37258            10531 main/binary-amd64/Packages.gz
+ e5bf5613006e4d6326c557519a1408d2            52217 main/binary-amd64/Packages
+ 48adb4318db25e32fb40d987beb9ee3d            10720 main/binary-amd64/Packages.gz
 SHA1:
- 80e52de7e01f8f6c4730e99e017a291d4758f26c              178 Release
+ 68d6d5733ee7e8ba12854163653829b4c028479a              178 Release
  e764cea5b567b2377cf58424bde0878ed94c8033            33937 main/binary-all/Packages
  7d000be1fb13e78237fbf5ab43970bdd3b6cd464             6586 main/binary-all/Packages.gz
- 28dd128dff571d5df1afef1123f68acb0ce569c7            51320 main/binary-amd64/Packages
- 779e4166212df09798d2d110eaa736a34d86376d            10531 main/binary-amd64/Packages.gz
+ 001308a9e9a478a0d2e2ccbe0005c6f79ddb58c7            52217 main/binary-amd64/Packages
+ 54a4aba0c9220a9d79c0c44a192a02b4a6cd6568            10720 main/binary-amd64/Packages.gz
 SHA256:
- 43ba770270f0cfd2f75a1ada5ea1d455e3400d9d89f11b357d20d1b0993cc930              178 Release
+ 97d62cab5cdbad7358bfcc93d1affb27da0e49b911517ea7f2f761dfea3503a4              178 Release
  e8f88daf5509ef85da363c06218f8229267f63f3a3e2e3fcf010aa1ad49362ad            33937 main/binary-all/Packages
  968925b5da51e4e4e8693d98729fefe1d46893070c6a52f2a2a9db8102b58729             6586 main/binary-all/Packages.gz
- 02a6160f4ba125eafd3aa0cb9fba2c4e8cf6424ce9df20951a860b755d8e535c            51320 main/binary-amd64/Packages
- 4a49264c0a7ae1fc0e258e20ebf637eb32abd4a9a9345c83e0e9aff698478882            10531 main/binary-amd64/Packages.gz
+ ce6f9aa44e3b4a8a553251a261dd9265b8b52599b9c86b68e45566b511fb6d68            52217 main/binary-amd64/Packages
+ 8b08c7cb537626365db9c786f37a7fa8c69f79cefa20c3e4e79ae14c600b7bd2            10720 main/binary-amd64/Packages.gz
 SHA512:
- 01b80f36b3a7ec20d7ecb4d1af9257e59b9dd470d32508f07621d17184a248026a02eaf00839ee403be27ed763b690f09752d90428586bd5fdedc01f4104cf06              178 Release
+ 01ae801df2347a8d5462a766a7a64e2320c493c077265b945df269ed3c8ac87889a41fa7d6d51f1bff5cb7923a5963e34b4cbd62dcee60d2796c17a78518a9eb              178 Release
  d6fe0dda963ad4cf295d8e5996a87cc08dc87600eeae6943d39d65260ff7cf2fc7cad202bd7f5385c49e9a9ccaae2e9645b2f3016cf4732cd9dd361d44d90577            33937 main/binary-all/Packages
  6aa6121dd60b6f05a660d7d6544d5a9036a334559b9de2a22b8fda38dd445b9d2b21fd4cc5206edf36e6318dd91062b1b33991b2d9950e114c4a9cf64b7fdd84             6586 main/binary-all/Packages.gz
- 6c63b0f72de5a976cecca297e553648e1275be54863b8967a622baf492dba391a83f82e2cdc8121fb900737cafc0e47acd68e285a8ce278d6096a5296099cc1f            51320 main/binary-amd64/Packages
- 7883d0f49273f49f5c7a13fae4c0b61a57404fbfc4fd031812b2b6bfe6b17eec4a3bf04dc9834845cf208cee65ac40609f878b891543e02adbdd1f5f690f7cbb            10531 main/binary-amd64/Packages.gz
+ 6704337ac9e10d1a38d73eed18b44cdaf2acea93f2da721e3c8abfd55036c5078da5d61ca4670bcd2d91e0069ef376e20a441cedbf2a96e7221c6916d5175bd7            52217 main/binary-amd64/Packages
+ fcc02b0055c31f12ea31eb67ffe33e67decc0d3b8045df7c92d31f88945d1e61619bbf29b53d89a8f9946e88fc6c95849e1cabc07623e12c6f88f33a12d78dd2            10720 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQNDAqs00BSp0T/Sm0uv5TPWXVvbwUCazi1DAAKCRAuv5TPWXVv
-bxtyAP4pGJ2flcE1TBjvJFRULSlXTWzX2dmqg17TTKYBP/aCWwD+P+kZBFKNZS1B
-sz0PWOG+72IpzebOxhFT4fkEQoOJQAI=
-=DrPg
+iHUEARYKAB0WIQQNDAqs00BSp0T/Sm0uv5TPWXVvbwUCazi3fQAKCRAuv5TPWXVv
+b32QAP45ZM6XhQZfFuvTZIRb3JPVCGZkR47kAIM2ybqi1FSUpgEA6TZBXq5Ys7FV
+7hPnl9GfhbrWVOefnfIoSu9RJkFzdgA=
+=c+45
 -----END PGP SIGNATURE-----
