@@ -415,6 +415,46 @@ Description: 34OS front-stage tools
 
 Package: 34os-tools
 Architecture: all
+Version: 2.2.23
+Priority: optional
+Section: misc
+Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
+Depends: bash, network-manager, man-db, apt, sudo
+Recommends: firefox-esr, fcitx5-frontend-gtk3, polkitd, mpv, shared-mime-info, desktop-file-utils
+Filename: pool/main/34os-tools_2.2.23_all.deb
+Size: 27014
+MD5sum: 5d923c03f2944e8fd0fc97b9edfcef1a
+SHA1: 90277422377b247fa61d417a2245b41cae253359
+SHA256: c92417941c0e97f7eb6f97bacc1ab7bd52c4205e6181def9233ebb1ccfb8177c
+SHA512: 8dd1ceb933fb68760c9602debd9fc046d4e8cb549d9d0db9afd4d124e54cbe02688028cc4fef2df67d4e0638d1ffad7f712e9c3c5438abc41910993d75c0654c
+Homepage: https://github.com/nekomimi0128/34OS
+Description: 34OS front-stage tools
+ 34man (Japanese manual), wifi, help, 34update, 34fetch, browser,
+ 34os-hotspot （共感通信， variable password, warns before the
+ Wi-Fi link drops, notifies through 34pop instead of gxmessage)
+ and the easter eggs beppan, 34time, unique and nyancat, the
+ front-stage commands of 34OS. Updates are delivered through
+ the 34OS apt repository and applied with 34update. Firefox ESR
+ is recommended (not depended on) so existing installs switch
+ their default browser to ESR when the Mozilla repository lists
+ are present, without blocking the update when they are not.
+ Also ships a polkit rule so the owner (sudo group) can reboot
+ and power off from the menu without an admin password, and a
+ sudoers drop-in that lets the sudo group run only the
+ argument-validating 34update-root helper without a password,
+ so 34update needs no admin password either. Also ships the
+ tty1 login wrapper: gui default screen gets the 34os-greeter
+ GUI login screen, cli keeps the fbterm CLI login. Also ships
+ play (mpv wrapper), its desktop entry and the system
+ mimeapps.list defaults, so wav/mp3/ogg/flac and other music
+ files play in the standard player with no chooser dialog.
+ Also ships Firefox ESR default preferences, including a
+ User-Agent that carries 34OS. Also puts the standard system
+ directories back on normal users' PATH (front stage first),
+ so pkill and friends work from a terminal.
+
+Package: 34os-tools
+Architecture: all
 Version: 2.2.2
 Priority: optional
 Section: misc
