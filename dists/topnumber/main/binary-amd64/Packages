@@ -1,5 +1,25 @@
 Package: 34os-astro
 Architecture: amd64
+Version: 2.3.10
+Priority: optional
+Section: x11
+Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
+Depends: libx11-6, libxft2, libxext6, libimlib2t64 | libimlib2
+Filename: pool/main/34os-astro_2.3.10_amd64.deb
+Size: 98072
+MD5sum: 019a01ab1da7790997d0e2900b62c17b
+SHA1: 37e77ac0c0f9f8e0adfed0084cd86633ca87442b
+SHA256: 955181aa76e9b79f7c1b0882773b2efbcb563132651234b194164aa35e59f010
+SHA512: 0b3a14e7d5e3c1f5d88ef675d0bf159da06cbdaca0c3b465447155d156e324b6fa514c593724d3c079544cd9ae6fb7f843b4f51d8da887786a08d939cfbeaa47
+Homepage: https://github.com/nekomimi0128/34OS
+Description: Astro desktop for 34OS
+ The Astro window manager of 34OS: left-rail menu, desktop
+ icons and panel. Delivered through the 34OS apt repository
+ and applied with 34update. The new window manager takes
+ effect at the next login.
+
+Package: 34os-astro
+Architecture: amd64
 Version: 2.3.2
 Priority: optional
 Section: x11
@@ -252,14 +272,16 @@ Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: bash, network-manager, man-db, apt, sudo
 Recommends: firefox-esr, fcitx5-frontend-gtk3
 Filename: pool/main/34os-tools_2.2.13_all.deb
-Size: 17404
-MD5sum: 1fb6a34971be75fbbb8c0c040dc4365f
-SHA1: dde124fef51f436e780c5ba4b5b14f74ddb41030
-SHA256: edf31d7694db922d9c16d8487cd719c46e5163273f534458685c88a264996512
-SHA512: 77d2f545e2e5fc1a0c5bb9fa31b14e9251db305394f61e7817044727f5a973e7f1e10ae718740aed55931cb498cdb96af5d6db57e9c055e4fd9b750a60361ea4
+Size: 19612
+MD5sum: 7fc4e9ed7a4832deace7a0b5726d5cbe
+SHA1: ed868d256966874fbecfe3104e05e0a1c5fb7593
+SHA256: 40bccaa1fcbd308b7d5d8f66ac4e6e08d2054dd313d18671af85475f1fb41c24
+SHA512: 353a54b2ed3a4a207985cbb6703669207551e2ae49ea0810affb4cefaf0033993d39957b92f7b9bf5570cb0ea7d69620d77571f2682f0bffe956072b0dd926f6
 Homepage: https://github.com/nekomimi0128/34OS
 Description: 34OS front-stage tools
- 34man (Japanese manual), wifi, help, 34update, 34fetch, browser
+ 34man (Japanese manual), wifi, help, 34update, 34fetch, browser,
+ 34os-hotspot （共感通信， variable password, warns before the
+ Wi-Fi link drops, notifies through 34pop instead of gxmessage)
  and the easter eggs beppan, 34time, unique and nyancat, the
  front-stage commands of 34OS. Updates are delivered through
  the 34OS apt repository and applied with 34update. Firefox ESR
