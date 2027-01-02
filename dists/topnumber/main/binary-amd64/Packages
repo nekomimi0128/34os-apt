@@ -102,6 +102,27 @@ Description: Astro desktop for 34OS
 
 Package: 34os-astro
 Architecture: amd64
+Version: 2.3.15
+Priority: optional
+Section: x11
+Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
+Depends: libx11-6, libxft2, libxext6, libxfixes3, libimlib2t64 | libimlib2
+Recommends: scrot
+Filename: pool/main/34os-astro_2.3.15_amd64.deb
+Size: 122338
+MD5sum: 08801000ec72de6fc55793dcd4b613f3
+SHA1: 8fdae69c5a430fbe1678901ca867f449987e3443
+SHA256: 76712edc36a7338c4227844a1a0af346a56d2e15677808616c4706ce91a95703
+SHA512: 2360615cf6436a1834210908160614556d44aedf619eaadfb128d84a7283c45906130637183d11d808564fb5086d7da82fee6b86fe6f1d463bdd9f1f61f6e8a7
+Homepage: https://github.com/nekomimi0128/34OS
+Description: Astro desktop for 34OS
+ The Astro window manager of 34OS: left-rail menu, desktop
+ icons and panel. Delivered through the 34OS apt repository
+ and applied with 34update. The new window manager takes
+ effect at the next login.
+
+Package: 34os-astro
+Architecture: amd64
 Version: 2.3.2
 Priority: optional
 Section: x11
@@ -484,6 +505,37 @@ Description: 34OS front-stage tools
 
 Package: 34os-tools
 Architecture: all
+Version: 2.2.18
+Priority: optional
+Section: misc
+Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
+Depends: bash, network-manager, man-db, apt, sudo
+Recommends: firefox-esr, fcitx5-frontend-gtk3, polkitd
+Filename: pool/main/34os-tools_2.2.18_all.deb
+Size: 22372
+MD5sum: d1615210294060dc1700f1f3df48f5f1
+SHA1: 13d959d1a6047ced49e3d3386c3d3155b1c80c8a
+SHA256: 7be796180b31e443d02acd68b1c6a35d6d71daa02df9f441be6c74fee8a4aa45
+SHA512: 33090c6c813c41300f4fe14d53504999773bea15652e4109f0baf9e16ad7ac4201a60f1099055d2c3b57312144e65d487b3913c76a3568f87e7e405f56565d4c
+Homepage: https://github.com/nekomimi0128/34OS
+Description: 34OS front-stage tools
+ 34man (Japanese manual), wifi, help, 34update, 34fetch, browser,
+ 34os-hotspot （共感通信， variable password, warns before the
+ Wi-Fi link drops, notifies through 34pop instead of gxmessage)
+ and the easter eggs beppan, 34time, unique and nyancat, the
+ front-stage commands of 34OS. Updates are delivered through
+ the 34OS apt repository and applied with 34update. Firefox ESR
+ is recommended (not depended on) so existing installs switch
+ their default browser to ESR when the Mozilla repository lists
+ are present, without blocking the update when they are not.
+ Also ships a polkit rule so the owner (sudo group) can reboot
+ and power off from the menu without an admin password, and a
+ sudoers drop-in that lets the sudo group run only the
+ argument-validating 34update-root helper without a password,
+ so 34update needs no admin password either.
+
+Package: 34os-tools
+Architecture: all
 Version: 2.2.1
 Priority: optional
 Section: misc
@@ -655,4 +707,3 @@ Description: 34OS front-stage tools
  eggs beppan, 34time, unique and nyancat, the front-stage
  commands of 34OS. Updates are delivered through
  the 34OS apt repository and applied with 34update.
-
