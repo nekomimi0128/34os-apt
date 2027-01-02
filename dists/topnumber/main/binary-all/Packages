@@ -377,6 +377,44 @@ Description: 34OS front-stage tools
 
 Package: 34os-tools
 Architecture: all
+Version: 2.2.22
+Priority: optional
+Section: misc
+Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
+Depends: bash, network-manager, man-db, apt, sudo
+Recommends: firefox-esr, fcitx5-frontend-gtk3, polkitd, mpv, shared-mime-info, desktop-file-utils
+Filename: pool/main/34os-tools_2.2.22_all.deb
+Size: 26284
+MD5sum: 62156599fe2afc29dd5b076f1a295e14
+SHA1: 289d4462b288e2ea5788f7ca28c6c020e7226e8a
+SHA256: 60d471d0f7b52e53bfa067c2ce0aba334637fd876ac1e3ecef3cf3a3fe2dc4a0
+SHA512: 8c7988d9815e4f7a161c3d6cb361617b0d10713e9865d09410b4d96505e68b15307f8707d4e4afabde2080fec14a81ce0c9404b5f326310d5a91ac1f05ef6643
+Homepage: https://github.com/nekomimi0128/34OS
+Description: 34OS front-stage tools
+ 34man (Japanese manual), wifi, help, 34update, 34fetch, browser,
+ 34os-hotspot （共感通信， variable password, warns before the
+ Wi-Fi link drops, notifies through 34pop instead of gxmessage)
+ and the easter eggs beppan, 34time, unique and nyancat, the
+ front-stage commands of 34OS. Updates are delivered through
+ the 34OS apt repository and applied with 34update. Firefox ESR
+ is recommended (not depended on) so existing installs switch
+ their default browser to ESR when the Mozilla repository lists
+ are present, without blocking the update when they are not.
+ Also ships a polkit rule so the owner (sudo group) can reboot
+ and power off from the menu without an admin password, and a
+ sudoers drop-in that lets the sudo group run only the
+ argument-validating 34update-root helper without a password,
+ so 34update needs no admin password either. Also ships the
+ tty1 login wrapper: gui default screen gets the 34os-greeter
+ GUI login screen, cli keeps the fbterm CLI login. Also ships
+ play (mpv wrapper), its desktop entry and the system
+ mimeapps.list defaults, so wav/mp3/ogg/flac and other music
+ files play in the standard player with no chooser dialog.
+ Also ships Firefox ESR default preferences, including a
+ User-Agent that carries 34OS.
+
+Package: 34os-tools
+Architecture: all
 Version: 2.2.2
 Priority: optional
 Section: misc
