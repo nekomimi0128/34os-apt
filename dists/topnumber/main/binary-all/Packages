@@ -341,6 +341,42 @@ Description: 34OS front-stage tools
 
 Package: 34os-tools
 Architecture: all
+Version: 2.2.21
+Priority: optional
+Section: misc
+Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
+Depends: bash, network-manager, man-db, apt, sudo
+Recommends: firefox-esr, fcitx5-frontend-gtk3, polkitd, mpv, shared-mime-info, desktop-file-utils
+Filename: pool/main/34os-tools_2.2.21_all.deb
+Size: 25804
+MD5sum: e529380696c494b115da99d02d9ca552
+SHA1: f864ed458712c602a3bc027e8c9a6fc241919db7
+SHA256: a5360583b36a4f4019d90e3027619070099634841ba418d4c5aa35f86fc8e9b6
+SHA512: d92f29b8a9db012fbbf85e111f972720c8ebd726f8be910bffaf8d35575cf11ab3f2ff046f447c4f40f22ba6a40c9bc2b39498051a7e6dd6708e7a3fa6bc525d
+Homepage: https://github.com/nekomimi0128/34OS
+Description: 34OS front-stage tools
+ 34man (Japanese manual), wifi, help, 34update, 34fetch, browser,
+ 34os-hotspot （共感通信， variable password, warns before the
+ Wi-Fi link drops, notifies through 34pop instead of gxmessage)
+ and the easter eggs beppan, 34time, unique and nyancat, the
+ front-stage commands of 34OS. Updates are delivered through
+ the 34OS apt repository and applied with 34update. Firefox ESR
+ is recommended (not depended on) so existing installs switch
+ their default browser to ESR when the Mozilla repository lists
+ are present, without blocking the update when they are not.
+ Also ships a polkit rule so the owner (sudo group) can reboot
+ and power off from the menu without an admin password, and a
+ sudoers drop-in that lets the sudo group run only the
+ argument-validating 34update-root helper without a password,
+ so 34update needs no admin password either. Also ships the
+ tty1 login wrapper: gui default screen gets the 34os-greeter
+ GUI login screen, cli keeps the fbterm CLI login. Also ships
+ play (mpv wrapper), its desktop entry and the system
+ mimeapps.list defaults, so wav/mp3/ogg/flac and other music
+ files play in the standard player with no chooser dialog.
+
+Package: 34os-tools
+Architecture: all
 Version: 2.2.2
 Priority: optional
 Section: misc
