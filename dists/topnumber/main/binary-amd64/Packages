@@ -1,6 +1,8 @@
 Package: 34os-astro
-Version: 2.3.10
 Architecture: amd64
+Version: 2.3.10
+Priority: optional
+Section: x11
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: libx11-6, libxft2, libxext6, libimlib2t64 | libimlib2
 Filename: pool/main/34os-astro_2.3.10_amd64.deb
@@ -8,8 +10,7 @@ Size: 98072
 MD5sum: 019a01ab1da7790997d0e2900b62c17b
 SHA1: 37e77ac0c0f9f8e0adfed0084cd86633ca87442b
 SHA256: 955181aa76e9b79f7c1b0882773b2efbcb563132651234b194164aa35e59f010
-Section: x11
-Priority: optional
+SHA512: 0b3a14e7d5e3c1f5d88ef675d0bf159da06cbdaca0c3b465447155d156e324b6fa514c593724d3c079544cd9ae6fb7f843b4f51d8da887786a08d939cfbeaa47
 Homepage: https://github.com/nekomimi0128/34OS
 Description: Astro desktop for 34OS
  The Astro window manager of 34OS: left-rail menu, desktop
@@ -18,8 +19,10 @@ Description: Astro desktop for 34OS
  effect at the next login.
 
 Package: 34os-astro
-Version: 2.3.11
 Architecture: amd64
+Version: 2.3.11
+Priority: optional
+Section: x11
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: libx11-6, libxft2, libxext6, libimlib2t64 | libimlib2
 Filename: pool/main/34os-astro_2.3.11_amd64.deb
@@ -27,8 +30,7 @@ Size: 102342
 MD5sum: a69ca9d47b240bda3199be7c4818f25e
 SHA1: a86cd160e8b78e8b025a66044b91f5f53a002ae3
 SHA256: 187ce797231e539d5332603d18246aabee9e97182fb14d1cb4e6c7a3032fe43a
-Section: x11
-Priority: optional
+SHA512: 08c365036026d07ca6ea01bfe8aa4328013940eb02b55bbacada52499d05e1f4ea78489da6792f043eaf8edadd05bd5cae9617aea8767eefb63452e6b14c19c4
 Homepage: https://github.com/nekomimi0128/34OS
 Description: Astro desktop for 34OS
  The Astro window manager of 34OS: left-rail menu, desktop
@@ -37,8 +39,10 @@ Description: Astro desktop for 34OS
  effect at the next login.
 
 Package: 34os-astro
-Version: 2.3.12
 Architecture: amd64
+Version: 2.3.12
+Priority: optional
+Section: x11
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: libx11-6, libxft2, libxext6, libimlib2t64 | libimlib2
 Filename: pool/main/34os-astro_2.3.12_amd64.deb
@@ -46,8 +50,7 @@ Size: 103128
 MD5sum: 8d4d9963f663ccf9fd305239f1cf5fec
 SHA1: 474e947e06dd333f631fbf7fe713e0be1d2a8e7e
 SHA256: fa226c76b55ff20b52214dc1e24f7cb79acdbd50740c13c26de4fbab323cf392
-Section: x11
-Priority: optional
+SHA512: 2cdebde9ac7de915a1f5aa1fb97535cc32136d68e3878cd71594085fc5be7a3b4b81dfbd021edec69b6941b3dab5295bc15835b451cc307f7eafc05ff29d952a
 Homepage: https://github.com/nekomimi0128/34OS
 Description: Astro desktop for 34OS
  The Astro window manager of 34OS: left-rail menu, desktop
@@ -56,8 +59,10 @@ Description: Astro desktop for 34OS
  effect at the next login.
 
 Package: 34os-astro
-Version: 2.3.13
 Architecture: amd64
+Version: 2.3.13
+Priority: optional
+Section: x11
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: libx11-6, libxft2, libxext6, libxfixes3, libimlib2t64 | libimlib2
 Recommends: scrot
@@ -66,8 +71,7 @@ Size: 111904
 MD5sum: 442cb3145bd63359f4a12a7e4812cc63
 SHA1: 9bfa63ac2e0d0af8c70594ea81c08eb1365e6b88
 SHA256: a9cdf06f23e3952e9a4c9d514dfda3c0fca112b3b3e43dbab27728a16cdb7661
-Section: x11
-Priority: optional
+SHA512: 1fd4366f48a780e78c21544a58f017cd077951072e025773c20afea5d2add230d68ccba582155439de581149ebcfc0be886b2e6c3366fa8eae6220542efd837e
 Homepage: https://github.com/nekomimi0128/34OS
 Description: Astro desktop for 34OS
  The Astro window manager of 34OS: left-rail menu, desktop
@@ -76,8 +80,10 @@ Description: Astro desktop for 34OS
  effect at the next login.
 
 Package: 34os-astro
-Version: 2.3.14
 Architecture: amd64
+Version: 2.3.14
+Priority: optional
+Section: x11
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: libx11-6, libxft2, libxext6, libxfixes3, libimlib2t64 | libimlib2
 Recommends: scrot
@@ -86,8 +92,7 @@ Size: 112032
 MD5sum: e9c38dc9b5bd1d64eef3e77970c42e9f
 SHA1: 874c879799af243235b0ebfa47955e3b593d79b4
 SHA256: 29aa4af00e36c3883c6845f5f63f847608c189bb72172ff10cf6820c4e8abedd
-Section: x11
-Priority: optional
+SHA512: 526fd76cc897df99d70c6c77482dc953ddfd15295dbeb91ddbb31f9d788623d546684d45c949a824a63b735ce4796b88e8f227d1bae174958ddbf1ae0cd1007e
 Homepage: https://github.com/nekomimi0128/34OS
 Description: Astro desktop for 34OS
  The Astro window manager of 34OS: left-rail menu, desktop
@@ -96,8 +101,10 @@ Description: Astro desktop for 34OS
  effect at the next login.
 
 Package: 34os-astro
-Version: 2.3.15
 Architecture: amd64
+Version: 2.3.15
+Priority: optional
+Section: x11
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: libx11-6, libxft2, libxext6, libxfixes3, libimlib2t64 | libimlib2
 Recommends: scrot
@@ -106,8 +113,7 @@ Size: 122338
 MD5sum: 08801000ec72de6fc55793dcd4b613f3
 SHA1: 8fdae69c5a430fbe1678901ca867f449987e3443
 SHA256: 76712edc36a7338c4227844a1a0af346a56d2e15677808616c4706ce91a95703
-Section: x11
-Priority: optional
+SHA512: 2360615cf6436a1834210908160614556d44aedf619eaadfb128d84a7283c45906130637183d11d808564fb5086d7da82fee6b86fe6f1d463bdd9f1f61f6e8a7
 Homepage: https://github.com/nekomimi0128/34OS
 Description: Astro desktop for 34OS
  The Astro window manager of 34OS: left-rail menu, desktop
@@ -116,8 +122,10 @@ Description: Astro desktop for 34OS
  effect at the next login.
 
 Package: 34os-astro
-Version: 2.3.16
 Architecture: amd64
+Version: 2.3.16
+Priority: optional
+Section: x11
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: libx11-6, libxft2, libxext6, libxfixes3, libimlib2t64 | libimlib2
 Recommends: scrot
@@ -126,8 +134,7 @@ Size: 122694
 MD5sum: 4c3491bcba7491d0da235740f5f1f511
 SHA1: f4bd0483cbf6f2dbaf8dcb9491a23844ed2fdb43
 SHA256: f537f4d6c9772d920c647977ada865f99286c52edb0bb8738a0443b654c95e50
-Section: x11
-Priority: optional
+SHA512: 2bc05b2df7e44cf005a047f4c02747f5e5a5b3ad8c391c95096d2740ab33e550428a23b50648d4d8736503ae1e4dec2df67680fd455439b937f5880a2421d9ee
 Homepage: https://github.com/nekomimi0128/34OS
 Description: Astro desktop for 34OS
  The Astro window manager of 34OS: left-rail menu, desktop
@@ -136,8 +143,10 @@ Description: Astro desktop for 34OS
  effect at the next login.
 
 Package: 34os-astro
-Version: 2.3.17
 Architecture: amd64
+Version: 2.3.17
+Priority: optional
+Section: x11
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: libx11-6, libxft2, libxext6, libxfixes3, libimlib2t64 | libimlib2
 Recommends: scrot
@@ -146,8 +155,7 @@ Size: 155780
 MD5sum: 1352bfdae109c44de62c98d30452b757
 SHA1: b0fa97ca88efa759de35219c57cdab58c3dad302
 SHA256: 1dfd0fbcaac6ab7974d52f1b4e71eabc78306e36f1994f616fb052fdcf7ac803
-Section: x11
-Priority: optional
+SHA512: 5ca1fc75aaeb6ab696bd294abe1e0a4a27b08a443c862a46544a1b547883cf44a590447751f76863644a3e31d24fe009060afc21ef734f6e43148b5a6fc196f2
 Homepage: https://github.com/nekomimi0128/34OS
 Description: Astro desktop for 34OS
  The Astro window manager of 34OS: left-rail menu, desktop
@@ -156,8 +164,10 @@ Description: Astro desktop for 34OS
  effect at the next login.
 
 Package: 34os-astro
-Version: 2.3.18
 Architecture: amd64
+Version: 2.3.18
+Priority: optional
+Section: x11
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: libx11-6, libxft2, libxext6, libxfixes3, libimlib2t64 | libimlib2
 Recommends: scrot
@@ -166,8 +176,7 @@ Size: 157348
 MD5sum: 8fb110e7af377f40cbf528f7e886544b
 SHA1: 30f3c4006ccc1b787a85f302e70d3285186b4cbd
 SHA256: 59ffbd0ff7d6ea616f29f815c0062ada5e2ec2b67a2c827772639a46f3c620fc
-Section: x11
-Priority: optional
+SHA512: 9f2eb9da70a634468d6ac9b34717bb228dcbce6161bc69a1c19bf61cacfcfe9a7648930e7ae5173de555e8e2bc7f52fbcdffe2ae42c5deae52e2a1174b384658
 Homepage: https://github.com/nekomimi0128/34OS
 Description: Astro desktop for 34OS
  The Astro window manager of 34OS: left-rail menu, desktop
@@ -176,8 +185,10 @@ Description: Astro desktop for 34OS
  effect at the next login.
 
 Package: 34os-astro
-Version: 2.3.19
 Architecture: amd64
+Version: 2.3.19
+Priority: optional
+Section: x11
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: libx11-6, libxft2, libxext6, libxfixes3, libdbus-1-3, libimlib2t64 | libimlib2
 Recommends: scrot
@@ -186,8 +197,7 @@ Size: 165048
 MD5sum: 5cd8d81e8989b2300190d3dc75d31150
 SHA1: 8e05c33e6ed296b8a024e9b147e815afd30666ab
 SHA256: ecf747d92eb49f172790663cee8f20c211b291f3ed7a069dd3a45ca8558234d1
-Section: x11
-Priority: optional
+SHA512: bf6f887423061ee04b6f04aeb80cc53dbc306604f025961f15bb351a1e1d86c53ce113b743af45ed645602732fcd5e363a6a360898a3a590202210778d1c6ccf
 Homepage: https://github.com/nekomimi0128/34OS
 Description: Astro desktop for 34OS
  The Astro window manager of 34OS: left-rail menu, desktop
@@ -196,27 +206,10 @@ Description: Astro desktop for 34OS
  effect at the next login.
 
 Package: 34os-astro
-Version: 2.3.2
 Architecture: amd64
-Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
-Depends: libx11-6, libxft2, libxext6, libimlib2t64 | libimlib2, x11-xserver-utils
-Filename: pool/main/34os-astro_2.3.2_amd64.deb
-Size: 40186
-MD5sum: fa451e3956b5b180651a880f09877e54
-SHA1: 592695c12085d8aa3cf9f1be6d9763a843e471aa
-SHA256: 14fd4e768cd61611d31ed6a8f315f05dbcc9c957505753d14c16c20cae28a63b
-Section: x11
-Priority: optional
-Homepage: https://github.com/nekomimi0128/34OS
-Description: Astro desktop for 34OS
- The Astro window manager of 34OS: left-rail menu, desktop
- icons and panel. Delivered through the 34OS apt repository
- and applied with 34update. The new window manager takes
- effect at the next login.
-
-Package: 34os-astro
 Version: 2.3.20
-Architecture: amd64
+Priority: optional
+Section: x11
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: libx11-6, libxft2, libxext6, libxfixes3, libdbus-1-3, libimlib2t64 | libimlib2
 Recommends: scrot
@@ -225,8 +218,7 @@ Size: 186962
 MD5sum: 89503f3d61bb1ba6f60bd59aaa92ffd3
 SHA1: 0fd22ebaecabcf106e5145433bb80aa562f602a0
 SHA256: 48241af43bca67675b6043615a8029f0542c640d77dcc5447ac2d0a213ff05e2
-Section: x11
-Priority: optional
+SHA512: 551f11954c5cf6ab85b9155dd4dfa91b4af37c8045f73ebbccc8d93f6ca1f572c6edc7462bf4ad7fccbb84082a428fc85bae7c9b28a88dbc37f7695bfff82f0f
 Homepage: https://github.com/nekomimi0128/34OS
 Description: Astro desktop for 34OS
  The Astro window manager of 34OS: left-rail menu, desktop
@@ -235,8 +227,51 @@ Description: Astro desktop for 34OS
  effect at the next login.
 
 Package: 34os-astro
-Version: 2.3.3
 Architecture: amd64
+Version: 2.3.21
+Priority: optional
+Section: x11
+Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
+Depends: libx11-6, libxft2, libxext6, libxfixes3, libdbus-1-3, libimlib2t64 | libimlib2
+Recommends: scrot
+Filename: pool/main/34os-astro_2.3.21_amd64.deb
+Size: 205174
+MD5sum: 71cdf4bebd1b93a73550c185eba4e142
+SHA1: c1cd30d2777f7245850cb8fa8b9f109a0e378d98
+SHA256: f97754d76cd26188d8d704062c2e508b06d87d63286dcbbf917c5f10f062b11f
+SHA512: 759dbc69ad66f96f6544ee5082522670d871fb69b86ae302e555b521704a881a2a7a4fb6bedcbc6d88b0c8e1068c311efa32f407f07fd3166326133fd82dd2d5
+Homepage: https://github.com/nekomimi0128/34OS
+Description: Astro desktop for 34OS
+ The Astro window manager of 34OS: left-rail menu, desktop
+ icons and panel. Delivered through the 34OS apt repository
+ and applied with 34update. The new window manager takes
+ effect at the next login.
+
+Package: 34os-astro
+Architecture: amd64
+Version: 2.3.2
+Priority: optional
+Section: x11
+Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
+Depends: libx11-6, libxft2, libxext6, libimlib2t64 | libimlib2, x11-xserver-utils
+Filename: pool/main/34os-astro_2.3.2_amd64.deb
+Size: 40186
+MD5sum: fa451e3956b5b180651a880f09877e54
+SHA1: 592695c12085d8aa3cf9f1be6d9763a843e471aa
+SHA256: 14fd4e768cd61611d31ed6a8f315f05dbcc9c957505753d14c16c20cae28a63b
+SHA512: 6815860c80d1d46e3f9952fa4776938e9cd30f695f28e5bd86a2ebf381911143d57f79bc974c3f453bcac02d76cb80f6c266899960a64b81e54be8912a76ac10
+Homepage: https://github.com/nekomimi0128/34OS
+Description: Astro desktop for 34OS
+ The Astro window manager of 34OS: left-rail menu, desktop
+ icons and panel. Delivered through the 34OS apt repository
+ and applied with 34update. The new window manager takes
+ effect at the next login.
+
+Package: 34os-astro
+Architecture: amd64
+Version: 2.3.3
+Priority: optional
+Section: x11
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: libx11-6, libxft2, libxext6, libimlib2t64 | libimlib2
 Filename: pool/main/34os-astro_2.3.3_amd64.deb
@@ -244,8 +279,7 @@ Size: 66932
 MD5sum: a30fd7dd94010ac32f2e32d0fb8513f5
 SHA1: 66267e50ab6c3c2199c216bc172e601678700c58
 SHA256: 50d2c36e08469352f3e1fc910b0de49bf2010bdd2b8a91187f4a468e57700896
-Section: x11
-Priority: optional
+SHA512: e2cff1ddd935ea056d3b09ccc1c1c59ef16ab317c8d26b3d5dd7a3a6959005781ebdf671e2ad39b4adc98bb8f02b05a8619c44949f4ef9cde5a02a53969efa1c
 Homepage: https://github.com/nekomimi0128/34OS
 Description: Astro desktop for 34OS
  The Astro window manager of 34OS: left-rail menu, desktop
@@ -254,8 +288,10 @@ Description: Astro desktop for 34OS
  effect at the next login.
 
 Package: 34os-astro
-Version: 2.3.4
 Architecture: amd64
+Version: 2.3.4
+Priority: optional
+Section: x11
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: libx11-6, libxft2, libxext6, libimlib2t64 | libimlib2
 Filename: pool/main/34os-astro_2.3.4_amd64.deb
@@ -263,8 +299,7 @@ Size: 68810
 MD5sum: 4a0cd0fb9871af854f0fe894cef89691
 SHA1: b14341f585babef743486d20d60ed503325e399a
 SHA256: 3538ebb3ddaf99a2cde7c31278b4467ad0bfb2feae21f6037ae1ff15e1ff6ac7
-Section: x11
-Priority: optional
+SHA512: 08aea624cd1c7c0261fe7e53c5b2e22d6bb5f7e98dfe710333ab2e52d47dcae5c10b5e381763cce3cb6c238f0f6d1b5950a69de4aa540815570653d9eb36f863
 Homepage: https://github.com/nekomimi0128/34OS
 Description: Astro desktop for 34OS
  The Astro window manager of 34OS: left-rail menu, desktop
@@ -273,8 +308,10 @@ Description: Astro desktop for 34OS
  effect at the next login.
 
 Package: 34os-astro
-Version: 2.3.5
 Architecture: amd64
+Version: 2.3.5
+Priority: optional
+Section: x11
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: libx11-6, libxft2, libxext6, libimlib2t64 | libimlib2
 Filename: pool/main/34os-astro_2.3.5_amd64.deb
@@ -282,8 +319,7 @@ Size: 69010
 MD5sum: 8657afa6c5a9ee5ffc31ae257bedb684
 SHA1: 3cb595c529d996f9591207c8ba9f1cfcbd05ed10
 SHA256: 044ee05007593af7b5afbf84f156714bc5f51a4b6b119e64bc1818f25948f52a
-Section: x11
-Priority: optional
+SHA512: a00a5642bdfaf40519faa5c7d3f094471968a7758f183c71e417c4197a18822ad9c2e7e839dde5c8103bd7d84353aa4b3490e2e8d782c3749445f1ea0633e15d
 Homepage: https://github.com/nekomimi0128/34OS
 Description: Astro desktop for 34OS
  The Astro window manager of 34OS: left-rail menu, desktop
@@ -292,8 +328,10 @@ Description: Astro desktop for 34OS
  effect at the next login.
 
 Package: 34os-astro
-Version: 2.3.6
 Architecture: amd64
+Version: 2.3.6
+Priority: optional
+Section: x11
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: libx11-6, libxft2, libxext6, libimlib2t64 | libimlib2
 Filename: pool/main/34os-astro_2.3.6_amd64.deb
@@ -301,8 +339,7 @@ Size: 69366
 MD5sum: 8a4ef51d076b82c80ce1fdd912610e8f
 SHA1: 2b07c0e5f63765b2ab54886c1e14cf4504966a5c
 SHA256: 47de58dd2b784a10df968f2027c1cc5dfb5b94f5f04408377729ce8530cb9dc7
-Section: x11
-Priority: optional
+SHA512: 1ba69407daa3bc0e3ce9ed10bedae7592ad318784d961c27cdc673f654d65101aa54ea88aa517ddcd806e1459c7eb30018bacab063ab148e70906ada5a8a1462
 Homepage: https://github.com/nekomimi0128/34OS
 Description: Astro desktop for 34OS
  The Astro window manager of 34OS: left-rail menu, desktop
@@ -311,8 +348,10 @@ Description: Astro desktop for 34OS
  effect at the next login.
 
 Package: 34os-astro
-Version: 2.3.7
 Architecture: amd64
+Version: 2.3.7
+Priority: optional
+Section: x11
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: libx11-6, libxft2, libxext6, libimlib2t64 | libimlib2
 Filename: pool/main/34os-astro_2.3.7_amd64.deb
@@ -320,8 +359,7 @@ Size: 71484
 MD5sum: fdf86e93173b10380978186b2019b5d8
 SHA1: e48adbb6a8c43813f9014767906525eab647e534
 SHA256: 88ecca89f4acf590275b5ee3622d3899908dc406a1d4d40f6368097dd2138935
-Section: x11
-Priority: optional
+SHA512: 842710deaf85f70424379c67f23c2c64f5b3d12319e2101529f64781d819aea10ca29548acb8933535adfd7c36e6e45ff8d4c2ec9f4f56d24bc7cdaf0ccfbc8c
 Homepage: https://github.com/nekomimi0128/34OS
 Description: Astro desktop for 34OS
  The Astro window manager of 34OS: left-rail menu, desktop
@@ -330,8 +368,10 @@ Description: Astro desktop for 34OS
  effect at the next login.
 
 Package: 34os-astro
-Version: 2.3.8
 Architecture: amd64
+Version: 2.3.8
+Priority: optional
+Section: x11
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: libx11-6, libxft2, libxext6, libimlib2t64 | libimlib2
 Filename: pool/main/34os-astro_2.3.8_amd64.deb
@@ -339,8 +379,7 @@ Size: 89968
 MD5sum: e93558d5b4429d89e59dd75322d7f17c
 SHA1: b2d5a98c6de0ea7e97c55e040ce0dec02e47fa6e
 SHA256: 0846057ea2c7047cf48ae96f2e7ceb47c13105f300a6bb8a19f7fc37d5a1624f
-Section: x11
-Priority: optional
+SHA512: 072a51b327427166c3a805c2b11305433953a4226ecae138b701f546f38156c6da536d7d832ee8219223062533ae3d80ebcac7a0b319dece189b762fdc21a5e8
 Homepage: https://github.com/nekomimi0128/34OS
 Description: Astro desktop for 34OS
  The Astro window manager of 34OS: left-rail menu, desktop
@@ -349,8 +388,10 @@ Description: Astro desktop for 34OS
  effect at the next login.
 
 Package: 34os-astro
-Version: 2.3.9
 Architecture: amd64
+Version: 2.3.9
+Priority: optional
+Section: x11
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: libx11-6, libxft2, libxext6, libimlib2t64 | libimlib2
 Filename: pool/main/34os-astro_2.3.9_amd64.deb
@@ -358,8 +399,7 @@ Size: 92412
 MD5sum: 0f5f55e23219564b32e612715f3e333b
 SHA1: fc906c3eaf3f27856ef7fd3d1a9193e9f62504bb
 SHA256: 2cc7db17db7125666005a43b58dbe1276d82b26a988fdd829301d7a209027365
-Section: x11
-Priority: optional
+SHA512: 2947a14ac699e46c68b3e7f6d7bf84a4430fdd3bd6fbfc8e842a18dd20ce02899bcc6a3328e2a0ccaaa446fb8b07bb5b152b0ee9e4b6891ac3ad028ab179b7c0
 Homepage: https://github.com/nekomimi0128/34OS
 Description: Astro desktop for 34OS
  The Astro window manager of 34OS: left-rail menu, desktop
@@ -368,42 +408,27 @@ Description: Astro desktop for 34OS
  effect at the next login.
 
 Package: 34os-keyring
-Version: 2.2.1
 Architecture: all
+Version: 2.2.1
+Priority: optional
+Section: misc
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Filename: pool/main/34os-keyring_2.2.1_all.deb
 Size: 1496
 MD5sum: 83c7281c5b0225133f38607d873afa60
 SHA1: fccfe7bafcb232729e79e082ea657a54cb01d08e
 SHA256: 7bb2e0f98a7a5373725f31076f65ba1db91fec4247030e022136a587b68b2b36
-Section: misc
-Priority: optional
+SHA512: 667f21bb6c85129f22660d46d4ba7b611fa5ba10e6bcd15b6e86aae61ba84e9d9a399b90258432446f9dea6ea566a6a3774a3c724fa34dcd3090373f506c6fc9
 Homepage: https://github.com/nekomimi0128/34OS
 Description: 34OS repository signing key
  Public key used by apt to verify that 34OS updates really
  come from the 34OS repository.
 
 Package: 34os-tools
-Version: 2.2.1
 Architecture: all
-Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
-Depends: bash, network-manager, man-db, apt, sudo
-Filename: pool/main/34os-tools_2.2.1_all.deb
-Size: 8178
-MD5sum: f3a7192bf7e600d6123ba10dac7d8ff1
-SHA1: 1a3363d1c8c142c9e224dad7ca3b7e2bba4506d3
-SHA256: 698721b3e7cd8132ca6cea556401c29ceb630091bd102766bb0dc7a3a6816fe7
-Section: misc
-Priority: optional
-Homepage: https://github.com/nekomimi0128/34OS
-Description: 34OS front-stage tools
- 34man (Japanese manual), wifi, help and 34update, the
- front-stage commands of 34OS. Updates are delivered through
- the 34OS apt repository and applied with 34update.
-
-Package: 34os-tools
 Version: 2.2.10
-Architecture: all
+Priority: optional
+Section: misc
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: bash, network-manager, man-db, apt, sudo
 Filename: pool/main/34os-tools_2.2.10_all.deb
@@ -411,8 +436,7 @@ Size: 16104
 MD5sum: 8de3f1b76f721dbc30da717cd6c1bcb8
 SHA1: b8a2b28d8635949a81c98127749990a07fb4f4e1
 SHA256: 8128b01df7b7467e9794289dcccc25ed5e3072708160ac753d537317268c4040
-Section: misc
-Priority: optional
+SHA512: 568dac69e8c9d89d352c4474b932c0886fbfb7c665b02ccaa396a728177465efecda77a6218833c827d730f67cbd895e43aabfed7ddaa21e8f6733a1c19c45d8
 Homepage: https://github.com/nekomimi0128/34OS
 Description: 34OS front-stage tools
  34man (Japanese manual), wifi, help, 34update, 34fetch and
@@ -421,8 +445,10 @@ Description: 34OS front-stage tools
  the 34OS apt repository and applied with 34update.
 
 Package: 34os-tools
-Version: 2.2.11
 Architecture: all
+Version: 2.2.11
+Priority: optional
+Section: misc
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: bash, network-manager, man-db, apt, sudo
 Recommends: firefox-esr
@@ -431,8 +457,7 @@ Size: 16890
 MD5sum: 72e14bc30a4db6e393f54f0b5a506536
 SHA1: 923e20c3ddb5b3e6f1825fb675ed82d5e5f00b43
 SHA256: 76c72e8d7c3ed8e451a4143c22fcfd4257edf480058e298f090c58407ae3db8a
-Section: misc
-Priority: optional
+SHA512: 9c03e897907334453c4461cba1677e0e2881dd65c6f9bfe0f2b5e2be5bc8334f0ba8fbf5a06e2688aaa13ebca04ebd2c55fbc6ce5c13acc734bdec1f0c7f721b
 Homepage: https://github.com/nekomimi0128/34OS
 Description: 34OS front-stage tools
  34man (Japanese manual), wifi, help, 34update, 34fetch, browser
@@ -444,8 +469,10 @@ Description: 34OS front-stage tools
  are present, without blocking the update when they are not.
 
 Package: 34os-tools
-Version: 2.2.12
 Architecture: all
+Version: 2.2.12
+Priority: optional
+Section: misc
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: bash, network-manager, man-db, apt, sudo
 Recommends: firefox-esr, fcitx5-frontend-gtk3
@@ -454,8 +481,7 @@ Size: 17134
 MD5sum: f37f805ab28425cc60e2c19a1273b94b
 SHA1: f449bc0b8b282ce7b8de73634c4043c24f2ab537
 SHA256: e98e10b85956321bdb580321f0d5e6e706cc18172c7635b5b6e251af173c13da
-Section: misc
-Priority: optional
+SHA512: 69cc3b749238db51e1d881998f909389c52054b5c05af1d8341f1e5ba6d73826065ca68627cbd1b63fb2af0700751ffabdaad8fe069fcd8f98b817ce998bdf6b
 Homepage: https://github.com/nekomimi0128/34OS
 Description: 34OS front-stage tools
  34man (Japanese manual), wifi, help, 34update, 34fetch, browser
@@ -467,8 +493,10 @@ Description: 34OS front-stage tools
  are present, without blocking the update when they are not.
 
 Package: 34os-tools
-Version: 2.2.13
 Architecture: all
+Version: 2.2.13
+Priority: optional
+Section: misc
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: bash, network-manager, man-db, apt, sudo
 Recommends: firefox-esr, fcitx5-frontend-gtk3
@@ -477,8 +505,7 @@ Size: 19612
 MD5sum: 7fc4e9ed7a4832deace7a0b5726d5cbe
 SHA1: ed868d256966874fbecfe3104e05e0a1c5fb7593
 SHA256: 40bccaa1fcbd308b7d5d8f66ac4e6e08d2054dd313d18671af85475f1fb41c24
-Section: misc
-Priority: optional
+SHA512: 353a54b2ed3a4a207985cbb6703669207551e2ae49ea0810affb4cefaf0033993d39957b92f7b9bf5570cb0ea7d69620d77571f2682f0bffe956072b0dd926f6
 Homepage: https://github.com/nekomimi0128/34OS
 Description: 34OS front-stage tools
  34man (Japanese manual), wifi, help, 34update, 34fetch, browser,
@@ -492,8 +519,10 @@ Description: 34OS front-stage tools
  are present, without blocking the update when they are not.
 
 Package: 34os-tools
-Version: 2.2.14
 Architecture: all
+Version: 2.2.14
+Priority: optional
+Section: misc
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: bash, network-manager, man-db, apt, sudo
 Recommends: firefox-esr, fcitx5-frontend-gtk3
@@ -502,8 +531,7 @@ Size: 19614
 MD5sum: 9801b3d7db8fc55fa4b71de4ac4a7661
 SHA1: 3d2dac1756e6585ba70b9060e64c9af931058e9e
 SHA256: 9da676a328827b61c2798ee6de327abf3c1fc547ecb87db4aa74d72ccf47aea1
-Section: misc
-Priority: optional
+SHA512: 2444655ba98741c1178ffc7ae66260043c4ff22b2974355e7c8a62bd2950f99fd88de27f569fdbf1ef4615ff89d185f6006104bc13bcf3c3ddb57b0087fbcde8
 Homepage: https://github.com/nekomimi0128/34OS
 Description: 34OS front-stage tools
  34man (Japanese manual), wifi, help, 34update, 34fetch, browser,
@@ -517,8 +545,10 @@ Description: 34OS front-stage tools
  are present, without blocking the update when they are not.
 
 Package: 34os-tools
-Version: 2.2.15
 Architecture: all
+Version: 2.2.15
+Priority: optional
+Section: misc
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: bash, network-manager, man-db, apt, sudo
 Recommends: firefox-esr, fcitx5-frontend-gtk3
@@ -527,8 +557,7 @@ Size: 19752
 MD5sum: f228a53fba2c8096c73a5dd43cbfe8be
 SHA1: e88b822178ea49c5adb228e9105c5d194a8211fe
 SHA256: 325a7f1381eb7ddfdee89d922393f8aa3bab644e35ddce23afa42927810bcab6
-Section: misc
-Priority: optional
+SHA512: b15eeab6720a88896c3b42599bfa949c6b4cc945b81128644c6cc885561bf6021e13931187a176b04293ba6544cf110e91d9538e9680500e10ae917d303dc237
 Homepage: https://github.com/nekomimi0128/34OS
 Description: 34OS front-stage tools
  34man (Japanese manual), wifi, help, 34update, 34fetch, browser,
@@ -542,8 +571,10 @@ Description: 34OS front-stage tools
  are present, without blocking the update when they are not.
 
 Package: 34os-tools
-Version: 2.2.16
 Architecture: all
+Version: 2.2.16
+Priority: optional
+Section: misc
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: bash, network-manager, man-db, apt, sudo
 Recommends: firefox-esr, fcitx5-frontend-gtk3, polkitd
@@ -552,8 +583,7 @@ Size: 20402
 MD5sum: 30f34a17f86cace3a8b8f30ad6f07180
 SHA1: f47769693a8a3a49637323cdff1001f8ed403b42
 SHA256: d2f4ee7f2cd72bc94d21f70b766f8c798af574eefc312f2b2ca75ba9095500c5
-Section: misc
-Priority: optional
+SHA512: 254262baa4de559b976a3d2711b4819f00c2ace6651af49af697b4fac66db5b53700bae782824132e78afdc6765925a680a8232c3a98fbd80265c6c796ff3713
 Homepage: https://github.com/nekomimi0128/34OS
 Description: 34OS front-stage tools
  34man (Japanese manual), wifi, help, 34update, 34fetch, browser,
@@ -569,8 +599,10 @@ Description: 34OS front-stage tools
  and power off from the menu without an admin password.
 
 Package: 34os-tools
-Version: 2.2.17
 Architecture: all
+Version: 2.2.17
+Priority: optional
+Section: misc
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: bash, network-manager, man-db, apt, sudo
 Recommends: firefox-esr, fcitx5-frontend-gtk3, polkitd
@@ -579,8 +611,7 @@ Size: 22372
 MD5sum: d99c5b90061082e2e2b4ed78285a1155
 SHA1: 5184f7a338dd6316affd3822477c491a3eb129df
 SHA256: 2d11f26edd4f27df1eaa61b493240faf8bde6c9a23f2b97d0195c58278c7cc1b
-Section: misc
-Priority: optional
+SHA512: 851e394f708009ff21f0686ce31f6457b30c29aec44f2d9488d9cd414754bffab77ac100e93b41503cf4b0af4b2a9a757523d3c1207e407f1f51f9e457bd7e67
 Homepage: https://github.com/nekomimi0128/34OS
 Description: 34OS front-stage tools
  34man (Japanese manual), wifi, help, 34update, 34fetch, browser,
@@ -599,8 +630,10 @@ Description: 34OS front-stage tools
  so 34update needs no admin password either.
 
 Package: 34os-tools
-Version: 2.2.18
 Architecture: all
+Version: 2.2.18
+Priority: optional
+Section: misc
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: bash, network-manager, man-db, apt, sudo
 Recommends: firefox-esr, fcitx5-frontend-gtk3, polkitd
@@ -609,8 +642,7 @@ Size: 22372
 MD5sum: d1615210294060dc1700f1f3df48f5f1
 SHA1: 13d959d1a6047ced49e3d3386c3d3155b1c80c8a
 SHA256: 7be796180b31e443d02acd68b1c6a35d6d71daa02df9f441be6c74fee8a4aa45
-Section: misc
-Priority: optional
+SHA512: 33090c6c813c41300f4fe14d53504999773bea15652e4109f0baf9e16ad7ac4201a60f1099055d2c3b57312144e65d487b3913c76a3568f87e7e405f56565d4c
 Homepage: https://github.com/nekomimi0128/34OS
 Description: 34OS front-stage tools
  34man (Japanese manual), wifi, help, 34update, 34fetch, browser,
@@ -629,8 +661,10 @@ Description: 34OS front-stage tools
  so 34update needs no admin password either.
 
 Package: 34os-tools
-Version: 2.2.19
 Architecture: all
+Version: 2.2.19
+Priority: optional
+Section: misc
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: bash, network-manager, man-db, apt, sudo
 Recommends: firefox-esr, fcitx5-frontend-gtk3, polkitd
@@ -639,8 +673,7 @@ Size: 24454
 MD5sum: 16c7095673e8c76b326144c9aa8d9209
 SHA1: 0561befa76205d9a6784e0ad58a17bdd5f5a0b4c
 SHA256: 778152c40a6cec108d64b6b4bbad1906978609219abf471a93427bf61edaaa99
-Section: misc
-Priority: optional
+SHA512: e4ef9c92f340946b41c240888cbb40bd4930b1975d1a12458cedb5104a1101955e148e15bf05fd15ff8ef2c3462ab6f99d3c33194647eac4ed6859ce9fe000b3
 Homepage: https://github.com/nekomimi0128/34OS
 Description: 34OS front-stage tools
  34man (Japanese manual), wifi, help, 34update, 34fetch, browser,
@@ -661,17 +694,18 @@ Description: 34OS front-stage tools
  GUI login screen, cli keeps the fbterm CLI login.
 
 Package: 34os-tools
-Version: 2.2.2
 Architecture: all
+Version: 2.2.1
+Priority: optional
+Section: misc
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: bash, network-manager, man-db, apt, sudo
-Filename: pool/main/34os-tools_2.2.2_all.deb
-Size: 9010
-MD5sum: b155633e0e90e16123566c225844c9cd
-SHA1: a0918dd87c4382b16ee50b0cbb2579f320f18f22
-SHA256: 584b98d5f2b89f9bbc10025f5c67614e526b79a643d12117bf2a9f9d10edad73
-Section: misc
-Priority: optional
+Filename: pool/main/34os-tools_2.2.1_all.deb
+Size: 8178
+MD5sum: f3a7192bf7e600d6123ba10dac7d8ff1
+SHA1: 1a3363d1c8c142c9e224dad7ca3b7e2bba4506d3
+SHA256: 698721b3e7cd8132ca6cea556401c29ceb630091bd102766bb0dc7a3a6816fe7
+SHA512: 47a46e05d0f9d361d0b233d8592b1a08d1ec2248001d6af895d18b1305b7f0fe924a194a12d315dc550434083a80b6cfe27246859f258ed1bcbd4b2f1b143e97
 Homepage: https://github.com/nekomimi0128/34OS
 Description: 34OS front-stage tools
  34man (Japanese manual), wifi, help and 34update, the
@@ -679,8 +713,10 @@ Description: 34OS front-stage tools
  the 34OS apt repository and applied with 34update.
 
 Package: 34os-tools
-Version: 2.2.20
 Architecture: all
+Version: 2.2.20
+Priority: optional
+Section: misc
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: bash, network-manager, man-db, apt, sudo
 Recommends: firefox-esr, fcitx5-frontend-gtk3, polkitd, mpv, xdg-utils, shared-mime-info, desktop-file-utils
@@ -689,8 +725,7 @@ Size: 25798
 MD5sum: 59c8f98f4fcbae0b69c16d944b759bc8
 SHA1: c95d686a499648617706c59c46bd8c5c042bd1f5
 SHA256: c043431abd3ac3c8afd002ca54a5de7bb98b10c4bef24f17f0caafafb94e2171
-Section: misc
-Priority: optional
+SHA512: 6e99cf5cce4cf2b643ba740ab1a706c3d0dac44066f7350c8830a55cff3a00b184527bbb0389dfda7daff93e8a0f47f8992109afbc4ec07a7b397c80e5ba812e
 Homepage: https://github.com/nekomimi0128/34OS
 Description: 34OS front-stage tools
  34man (Japanese manual), wifi, help, 34update, 34fetch, browser,
@@ -714,8 +749,10 @@ Description: 34OS front-stage tools
  files play in the standard player with no chooser dialog.
 
 Package: 34os-tools
-Version: 2.2.21
 Architecture: all
+Version: 2.2.21
+Priority: optional
+Section: misc
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: bash, network-manager, man-db, apt, sudo
 Recommends: firefox-esr, fcitx5-frontend-gtk3, polkitd, mpv, shared-mime-info, desktop-file-utils
@@ -724,8 +761,7 @@ Size: 25804
 MD5sum: e529380696c494b115da99d02d9ca552
 SHA1: f864ed458712c602a3bc027e8c9a6fc241919db7
 SHA256: a5360583b36a4f4019d90e3027619070099634841ba418d4c5aa35f86fc8e9b6
-Section: misc
-Priority: optional
+SHA512: d92f29b8a9db012fbbf85e111f972720c8ebd726f8be910bffaf8d35575cf11ab3f2ff046f447c4f40f22ba6a40c9bc2b39498051a7e6dd6708e7a3fa6bc525d
 Homepage: https://github.com/nekomimi0128/34OS
 Description: 34OS front-stage tools
  34man (Japanese manual), wifi, help, 34update, 34fetch, browser,
@@ -749,8 +785,10 @@ Description: 34OS front-stage tools
  files play in the standard player with no chooser dialog.
 
 Package: 34os-tools
-Version: 2.2.22
 Architecture: all
+Version: 2.2.22
+Priority: optional
+Section: misc
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: bash, network-manager, man-db, apt, sudo
 Recommends: firefox-esr, fcitx5-frontend-gtk3, polkitd, mpv, shared-mime-info, desktop-file-utils
@@ -759,8 +797,7 @@ Size: 26284
 MD5sum: 62156599fe2afc29dd5b076f1a295e14
 SHA1: 289d4462b288e2ea5788f7ca28c6c020e7226e8a
 SHA256: 60d471d0f7b52e53bfa067c2ce0aba334637fd876ac1e3ecef3cf3a3fe2dc4a0
-Section: misc
-Priority: optional
+SHA512: 8c7988d9815e4f7a161c3d6cb361617b0d10713e9865d09410b4d96505e68b15307f8707d4e4afabde2080fec14a81ce0c9404b5f326310d5a91ac1f05ef6643
 Homepage: https://github.com/nekomimi0128/34OS
 Description: 34OS front-stage tools
  34man (Japanese manual), wifi, help, 34update, 34fetch, browser,
@@ -786,8 +823,10 @@ Description: 34OS front-stage tools
  User-Agent that carries 34OS.
 
 Package: 34os-tools
-Version: 2.2.23
 Architecture: all
+Version: 2.2.23
+Priority: optional
+Section: misc
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: bash, network-manager, man-db, apt, sudo
 Recommends: firefox-esr, fcitx5-frontend-gtk3, polkitd, mpv, shared-mime-info, desktop-file-utils
@@ -796,8 +835,7 @@ Size: 27014
 MD5sum: 5d923c03f2944e8fd0fc97b9edfcef1a
 SHA1: 90277422377b247fa61d417a2245b41cae253359
 SHA256: c92417941c0e97f7eb6f97bacc1ab7bd52c4205e6181def9233ebb1ccfb8177c
-Section: misc
-Priority: optional
+SHA512: 8dd1ceb933fb68760c9602debd9fc046d4e8cb549d9d0db9afd4d124e54cbe02688028cc4fef2df67d4e0638d1ffad7f712e9c3c5438abc41910993d75c0654c
 Homepage: https://github.com/nekomimi0128/34OS
 Description: 34OS front-stage tools
  34man (Japanese manual), wifi, help, 34update, 34fetch, browser,
@@ -825,8 +863,10 @@ Description: 34OS front-stage tools
  so pkill and friends work from a terminal.
 
 Package: 34os-tools
-Version: 2.2.24
 Architecture: all
+Version: 2.2.24
+Priority: optional
+Section: misc
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: bash, network-manager, man-db, apt, sudo
 Recommends: firefox-esr, fcitx5-frontend-gtk3, polkitd, mpv, shared-mime-info, desktop-file-utils, pulseaudio
@@ -835,8 +875,7 @@ Size: 28074
 MD5sum: a523366890802633a73cf18f769c0a7f
 SHA1: b9fe7aed219b163766e3e45027a3367c90505570
 SHA256: c1ea134f6e4742e93ee22cdaccd4a49e05977a414c64f448becdba51c26f10cd
-Section: misc
-Priority: optional
+SHA512: b7a01c0a7b6435a65b7c9474fa3bc7714c0aa491f1cdecccbdf6e7ac2cb56fa7ee9dfd92575033d723bb35aa175614b8ede392139687d3d0ad530d94c6e9ce74
 Homepage: https://github.com/nekomimi0128/34OS
 Description: 34OS front-stage tools
  34man (Japanese manual), wifi, help, 34update, 34fetch, browser,
@@ -867,8 +906,77 @@ Description: 34OS front-stage tools
  browser wrapper starts the real daemon instead.
 
 Package: 34os-tools
-Version: 2.2.3
 Architecture: all
+Version: 2.2.25
+Priority: optional
+Section: misc
+Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
+Depends: bash, network-manager, man-db, apt, sudo
+Recommends: firefox-esr, fcitx5-frontend-gtk3, polkitd, mpv, shared-mime-info, desktop-file-utils, pulseaudio, xdg-desktop-portal
+Filename: pool/main/34os-tools_2.2.25_all.deb
+Size: 28522
+MD5sum: 9bfa3bd5adb00a790f5e12daa9665333
+SHA1: 2f8c6b8958a359af35249b0aea676e276a4015df
+SHA256: 6fa3dfd120efe220bf6089944809adb0c2d1f4b19796109dedc5af997a4b3446
+SHA512: 85ce5fa557817822064493a1435e8ee511b790120a0448601b8267e8f82495e2c336fe7dfcb7bcf5b57d2cb38c7a3312545a80c399565514becab463d1402d32
+Homepage: https://github.com/nekomimi0128/34OS
+Description: 34OS front-stage tools
+ 34man (Japanese manual), wifi, help, 34update, 34fetch, browser,
+ 34os-hotspot （共感通信， variable password, warns before the
+ Wi-Fi link drops, notifies through 34pop instead of gxmessage)
+ and the easter eggs beppan, 34time, unique and nyancat, the
+ front-stage commands of 34OS. Updates are delivered through
+ the 34OS apt repository and applied with 34update. Firefox ESR
+ is recommended (not depended on) so existing installs switch
+ their default browser to ESR when the Mozilla repository lists
+ are present, without blocking the update when they are not.
+ Also ships a polkit rule so the owner (sudo group) can reboot
+ and power off from the menu without an admin password, and a
+ sudoers drop-in that lets the sudo group run only the
+ argument-validating 34update-root helper without a password,
+ so 34update needs no admin password either. Also ships the
+ tty1 login wrapper: gui default screen gets the 34os-greeter
+ GUI login screen, cli keeps the fbterm CLI login. Also ships
+ play (mpv wrapper), its desktop entry and the system
+ mimeapps.list defaults, so wav/mp3/ogg/flac and other music
+ files play in the standard player with no chooser dialog.
+ Also ships Firefox ESR default preferences, including a
+ User-Agent that carries 34OS. Also puts the standard system
+ directories back on normal users' PATH (front stage first),
+ so pkill and friends work from a terminal. Also ships the
+ minimal PulseAudio daemon config and recommends pulseaudio:
+ Firefox ESR segfaults under apulse on heavy pages, so the
+ browser wrapper starts the real daemon instead. Also points
+ Firefox's file upload/save dialog at xdg-desktop-portal
+ (recommended, same reason) so the 34os-portal backend from
+ 34os-astro shows the 書庫-style 34OS chooser instead of the
+ stock GTK one; the browser wrapper hands DISPLAY to the
+ DBus activation environment for the activated backend.
+
+Package: 34os-tools
+Architecture: all
+Version: 2.2.2
+Priority: optional
+Section: misc
+Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
+Depends: bash, network-manager, man-db, apt, sudo
+Filename: pool/main/34os-tools_2.2.2_all.deb
+Size: 9010
+MD5sum: b155633e0e90e16123566c225844c9cd
+SHA1: a0918dd87c4382b16ee50b0cbb2579f320f18f22
+SHA256: 584b98d5f2b89f9bbc10025f5c67614e526b79a643d12117bf2a9f9d10edad73
+SHA512: 80b5efc5eb1e6750c2f8da8dc488a135f0d996d0f94e1fc903e8ed534900bf5ee5a4057d5281f6019e7d6742b3945f5bc888fac9529ba2a90d3691e8f7f65471
+Homepage: https://github.com/nekomimi0128/34OS
+Description: 34OS front-stage tools
+ 34man (Japanese manual), wifi, help and 34update, the
+ front-stage commands of 34OS. Updates are delivered through
+ the 34OS apt repository and applied with 34update.
+
+Package: 34os-tools
+Architecture: all
+Version: 2.2.3
+Priority: optional
+Section: misc
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: bash, network-manager, man-db, apt, sudo
 Filename: pool/main/34os-tools_2.2.3_all.deb
@@ -876,8 +984,7 @@ Size: 9120
 MD5sum: 2894d8ed6a41adf247f2ca61f928ccf2
 SHA1: 30f973e797c7c67bf2267acae5ee9789b45ad77d
 SHA256: 259d40264b7dba35a1e865ad218e820785805141dd273825461228bd314af678
-Section: misc
-Priority: optional
+SHA512: 18e87a46338f842056f5bb15354aea325dbd5a897651c67e5c7f47ac655a0af829c21791b2d8bb735382830ec4954df66bb8ea0301e8da30906c607c39220985
 Homepage: https://github.com/nekomimi0128/34OS
 Description: 34OS front-stage tools
  34man (Japanese manual), wifi, help and 34update, the
@@ -885,8 +992,10 @@ Description: 34OS front-stage tools
  the 34OS apt repository and applied with 34update.
 
 Package: 34os-tools
-Version: 2.2.4
 Architecture: all
+Version: 2.2.4
+Priority: optional
+Section: misc
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: bash, network-manager, man-db, apt, sudo
 Filename: pool/main/34os-tools_2.2.4_all.deb
@@ -894,8 +1003,7 @@ Size: 9340
 MD5sum: 31affcfc077f580dd23aa686ad6ff75a
 SHA1: a53060dc5c2f55aab4c25bfbc009d2657ae7b697
 SHA256: d9f7a0c01c406eb211d2ae106938982586c74017d77afd5a143b284323ff3c89
-Section: misc
-Priority: optional
+SHA512: ee673b54533314f0e5441d6864830371b89a7a273c466357a9c1f05ead58f164d95629c5966aa0d7dd96b112d77306e1ed52d31bf4c9dc197cb1cb798c31e099
 Homepage: https://github.com/nekomimi0128/34OS
 Description: 34OS front-stage tools
  34man (Japanese manual), wifi, help and 34update, the
@@ -903,8 +1011,10 @@ Description: 34OS front-stage tools
  the 34OS apt repository and applied with 34update.
 
 Package: 34os-tools
-Version: 2.2.5
 Architecture: all
+Version: 2.2.5
+Priority: optional
+Section: misc
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: bash, network-manager, man-db, apt, sudo
 Filename: pool/main/34os-tools_2.2.5_all.deb
@@ -912,8 +1022,7 @@ Size: 9458
 MD5sum: bb2b32eda6c2c0e9e2cbc38b1b2f4d17
 SHA1: 3c8c6140be05cd0176d2f423ac1c4aade227b11c
 SHA256: 287a666c6dbd367abc2a3c2d967cf7ae6220aa66a15f7da5669d4d87b73f0256
-Section: misc
-Priority: optional
+SHA512: 24612e43d29a9eae34a8ad508cf847019cc38175fdc271b3b3061bcee1f31ae81cd36052937f197aad2e073c1d965609ced6e4827616f917367737d7d5c0e8f8
 Homepage: https://github.com/nekomimi0128/34OS
 Description: 34OS front-stage tools
  34man (Japanese manual), wifi, help and 34update, the
@@ -921,8 +1030,10 @@ Description: 34OS front-stage tools
  the 34OS apt repository and applied with 34update.
 
 Package: 34os-tools
-Version: 2.2.6
 Architecture: all
+Version: 2.2.6
+Priority: optional
+Section: misc
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: bash, network-manager, man-db, apt, sudo
 Filename: pool/main/34os-tools_2.2.6_all.deb
@@ -930,8 +1041,7 @@ Size: 9962
 MD5sum: ed8fdf035b28dd547a6b503be97463c6
 SHA1: 56686d5fc91dee001cc3499f38002236e0892d26
 SHA256: ddb74be3f0c52c07730bcd88b2d57fd282b4a21e9aea7b66db45fff547b30ef4
-Section: misc
-Priority: optional
+SHA512: 8c15221f418bd3e4503c553e7e17486acf8ac363dd76263ce4ca3212311a1a9187bde82f80820ae8deb5d18fea211919f0f2004308b0b0ee940d8d0a4d3f8ced
 Homepage: https://github.com/nekomimi0128/34OS
 Description: 34OS front-stage tools
  34man (Japanese manual), wifi, help, 34update and beppan, the
@@ -939,8 +1049,10 @@ Description: 34OS front-stage tools
  the 34OS apt repository and applied with 34update.
 
 Package: 34os-tools
-Version: 2.2.7
 Architecture: all
+Version: 2.2.7
+Priority: optional
+Section: misc
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: bash, network-manager, man-db, apt, sudo
 Filename: pool/main/34os-tools_2.2.7_all.deb
@@ -948,8 +1060,7 @@ Size: 13954
 MD5sum: 897a4fbb4d3b7eae7c29d4fd086481cf
 SHA1: 2b7a17f99a89f7fcaf9dc75aea9de9f2c501c808
 SHA256: e59af7a3887b4e51c2cc96054fda402b5a1a16580a33e26fcfce657c9a062829
-Section: misc
-Priority: optional
+SHA512: ae65b27498d3f9fcc7258483317292802bb58f80aea78049a9484b5638e09a1531e8c4c4853fecfc7bccb8efc500b4d821d157d5cfa3753eb7076aee34b80ee1
 Homepage: https://github.com/nekomimi0128/34OS
 Description: 34OS front-stage tools
  34man (Japanese manual), wifi, help, 34update and the easter
@@ -958,8 +1069,10 @@ Description: 34OS front-stage tools
  the 34OS apt repository and applied with 34update.
 
 Package: 34os-tools
-Version: 2.2.8
 Architecture: all
+Version: 2.2.8
+Priority: optional
+Section: misc
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: bash, network-manager, man-db, apt, sudo
 Filename: pool/main/34os-tools_2.2.8_all.deb
@@ -967,8 +1080,7 @@ Size: 14026
 MD5sum: dcffad323da9f06c47ed865ec9809a08
 SHA1: 72a88298527f795863aa683558e6101f70445a5e
 SHA256: c74d6dffa9583e8c81bf77e7f874043e44d7ad1305a75d48a13b3ac1cf9d5c25
-Section: misc
-Priority: optional
+SHA512: 085b2395e6f937e262336e7952eb223930914aee7df103ba23e2b74d33ddb750341b8471a04fe35f27959ed41462f04de81e7bf2478eebd1340b66acbfadcec0
 Homepage: https://github.com/nekomimi0128/34OS
 Description: 34OS front-stage tools
  34man (Japanese manual), wifi, help, 34update and the easter
@@ -977,8 +1089,10 @@ Description: 34OS front-stage tools
  the 34OS apt repository and applied with 34update.
 
 Package: 34os-tools
-Version: 2.2.9
 Architecture: all
+Version: 2.2.9
+Priority: optional
+Section: misc
 Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
 Depends: bash, network-manager, man-db, apt, sudo
 Filename: pool/main/34os-tools_2.2.9_all.deb
@@ -986,8 +1100,7 @@ Size: 14228
 MD5sum: d4c626d5ace6715c6d7c3f56db699ed1
 SHA1: ed3dd0f89ae5f10886066c083039ec76c17de26c
 SHA256: daed41416bf65776751a98413e3206ebea392e5f8cbcd009cba757841fe5fe43
-Section: misc
-Priority: optional
+SHA512: 0573edccbf96c6e4ea8f9a6ca856c2354ec51965b30658b97a7d53f2373971a27676f776786cd4b0db4282e0ba56fd4f368490531eb8008b52d06cec09c28586
 Homepage: https://github.com/nekomimi0128/34OS
 Description: 34OS front-stage tools
  34man (Japanese manual), wifi, help, 34update and the easter
