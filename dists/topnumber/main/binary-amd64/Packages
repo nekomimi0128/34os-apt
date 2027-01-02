@@ -1129,3 +1129,51 @@ Description: 34OS front-stage tools
  commands of 34OS. Updates are delivered through
  the 34OS apt repository and applied with 34update.
 
+Package: 34os-tools
+Architecture: all
+Version: 2.2.26
+Priority: optional
+Section: misc
+Maintainer: 34OS Project <contact@34os.nekomimi0128.com>
+Depends: bash, network-manager, man-db, apt, sudo
+Recommends: firefox-esr, fcitx5-frontend-gtk3, polkitd, mpv, shared-mime-info, desktop-file-utils, pulseaudio, xdg-desktop-portal
+Filename: pool/main/34os-tools_2.2.26_all.deb
+Size: 28798
+MD5sum: e184d40004a8ac91308293a35df470a5
+SHA1: 7ffba79aef649dc7b639077f993770abd746113f
+SHA256: 6f7bf10521b9f1e5a79339d2e11c0e1e2620cc77977bf3cd56a3baf43c8a109f
+SHA512: 49bb40bc51582f62f4d0f5ac66cd0a6c48dfc37d1961ce407cf62790f3da37c19d6c21bd8b68073ba97aa1a887df4b3274ebe9c64a63c63513b05b1ebb259a36
+Homepage: https://github.com/nekomimi0128/34OS
+Description: 34OS front-stage tools
+ 34man (Japanese manual), wifi, help, 34update, 34fetch, browser,
+ 34os-hotspot （共感通信， variable password, warns before the
+ Wi-Fi link drops, notifies through 34pop instead of gxmessage)
+ and the easter eggs beppan, 34time, unique and nyancat, the
+ front-stage commands of 34OS. Updates are delivered through
+ the 34OS apt repository and applied with 34update. Firefox ESR
+ is recommended (not depended on) so existing installs switch
+ their default browser to ESR when the Mozilla repository lists
+ are present, without blocking the update when they are not.
+ Also ships a polkit rule so the owner (sudo group) can reboot
+ and power off from the menu without an admin password, and a
+ sudoers drop-in that lets the sudo group run only the
+ argument-validating 34update-root helper without a password,
+ so 34update needs no admin password either. Also ships the
+ tty1 login wrapper: gui default screen gets the 34os-greeter
+ GUI login screen, cli keeps the fbterm CLI login. Also ships
+ play (mpv wrapper), its desktop entry and the system
+ mimeapps.list defaults, so wav/mp3/ogg/flac and other music
+ files play in the standard player with no chooser dialog.
+ Also ships Firefox ESR default preferences, including a
+ User-Agent that carries 34OS. Also puts the standard system
+ directories back on normal users' PATH (front stage first),
+ so pkill and friends work from a terminal. Also ships the
+ minimal PulseAudio daemon config and recommends pulseaudio:
+ Firefox ESR segfaults under apulse on heavy pages, so the
+ browser wrapper starts the real daemon instead. Also points
+ Firefox's file upload/save dialog at xdg-desktop-portal
+ (recommended, same reason) so the 34os-portal backend from
+ 34os-astro shows the 書庫-style 34OS chooser instead of the
+ stock GTK one; the browser wrapper hands DISPLAY to the
+ DBus activation environment for the activated backend.
+
